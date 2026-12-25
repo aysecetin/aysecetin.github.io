@@ -1,366 +1,549 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><script>(function(){try{var s=localStorage.getItem("portfolio-lang"),l=(s==="en"||s==="tr")?s:((navigator.language||"").toLowerCase().indexOf("tr")===0?"tr":"en");document.documentElement.lang=l}catch(e){}})();</script>
+<meta charset="utf-8">
+<script>(function(){var d=document.documentElement;d.className="js";try{var s=localStorage.getItem("portfolio-lang"),l=(s==="en"||s==="tr")?s:((navigator.language||"").toLowerCase().indexOf("tr")===0?"tr":"en");d.lang=l}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ayşe Çetin — Frontend & mobile developer</title>
-<meta name="description" content="Portfolio of Ayşe Çetin: Tickstream, Daily Brew, Color Gates Puzzle, Sanık Kim?, internships and earlier projects.">
-<meta property="og:title" content="Ayşe Çetin — Frontend & mobile developer">
-<meta property="og:description" content="Portfolio of Ayşe Çetin: Tickstream, Daily Brew, Color Gates Puzzle, Sanık Kim?, internships and earlier projects.">
+<title>Ayşe Çetin, frontend &amp; mobile developer</title>
+<meta name="description" content="Ayşe Çetin designs, builds and ships apps. Three are on the App Store: Daily Brew, Color Gates Puzzle and Sanık Kim? Open to junior frontend and React Native roles.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aysecetin.github.io/">
+<meta property="og:title" content="Ayşe Çetin, frontend &amp; mobile developer">
+<meta property="og:description" content="I design, build and ship apps. Three of them are on the App Store.">
+<meta property="og:image" content="https://aysecetin.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EAE4FB">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<style>:root{--green:#2F6B5C;--ink:#3B2B21;--ink2:#56453A;--ink3:#7B6555;--cream:#FAF2E6;--line:#EDDFCB;--brown:#A35F3C;--purple:#1A5A96;--serif:'Fraunces',Georgia,serif}
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&amp;family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+/* Tek renk düzeni: lila, beyaz, mor. Renkli olan yalnızca ekran görüntüleri ve bulmaca. */
+:root{
+  --ink:#1D1533;--ink-soft:#544B6B;--tint:#F5F2FD;--rule:#E2DBF2;--lilac:#EAE4FB;--violet:#6528C9;
+  --red:#EF3350;--blue:#2B6BF3;--yellow:#FFC72E;--purple:#8B40EC;--board:#13233F;
+  --display:'Gabarito','Trebuchet MS',sans-serif;--body:'Instrument Sans',system-ui,sans-serif;
+  --gut:clamp(20px,4.4vw,64px);
+}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif}
-a{color:inherit}a:hover{opacity:.85}
-img{max-width:100%}
-h1,h2,h3,h4,p{margin:0}
-.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--cream);padding:8px 14px;border-radius:8px;z-index:20}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.5 var(--body)}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:var(--gut)}
+.skip{position:absolute;left:-999px;top:8px;z-index:20;background:var(--ink);color:#fff;padding:10px 16px}
 .skip:focus{left:8px}
-.wrap{max-width:1200px;margin:0 auto;padding-left:32px;padding-right:32px}
-@media (max-width:600px){.wrap{padding-left:20px;padding-right:20px}}
-.top{position:sticky;top:0;z-index:10;background:var(--cream);border-bottom:1px solid var(--line)}
-.nav{padding-top:18px;padding-bottom:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
-.brand{font-family:var(--serif);font-weight:600;font-size:20px;text-decoration:none}
-.nav-r{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;font-size:15px;font-weight:500}
-.nav-r>a{text-decoration:none;color:#4A3A2F}
-.lang{display:flex;gap:2px;padding:3px;border-radius:999px;border:1px solid #E0CDB4;background:#FFF8EE}
-.lang button{min-width:44px;min-height:36px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:#4A3A2F;font:inherit;font-size:13px;font-weight:600;letter-spacing:.06em;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
-.btn-dark{padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--cream)!important;text-decoration:none}
-.kicker{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
-.kicker.brown{color:var(--brown)}.kicker.purple{color:var(--purple)}.kicker.peach{color:#E39A6E}
-.lead{max-width:640px;font-size:20px;line-height:1.55;color:var(--ink2)}
-.hero{padding-top:104px;padding-bottom:96px;display:flex;flex-direction:column;gap:56px}
-.hero-text{display:flex;flex-direction:column;gap:28px;max-width:920px}
-h1{font-family:var(--serif);font-weight:600;font-size:clamp(40px,6.4vw,84px);line-height:1.02;letter-spacing:-.02em}
-.hero-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px}
-.pcard{text-decoration:none;display:flex;align-items:center;gap:22px;padding:24px 28px;border-radius:28px}
-.pcard img{width:72px;height:72px;border-radius:18px;flex-shrink:0}
-.pcard>div{display:flex;flex-direction:column;gap:4px;flex-grow:1}
-.pc-t{font-family:var(--serif);font-weight:600;font-size:26px}
-.pc-s{font-size:15px}
-.pc-a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:999px;flex-shrink:0}
-.pcard.db{background:#F5E2CB;color:#3E2D23}.pcard.db .pc-s{color:#5C4636}.pcard.db .pc-a{background:#3E2D23;color:#F3EBDF}
-.pcard.cg{background:#E6EEF5;color:#0D3B66}.pcard.cg .pc-s{color:#3D5F80}.pcard.cg .pc-a{background:var(--purple);color:#fff}
-.sec{border-top:1px solid var(--line)}
-.sec-in{padding-top:112px;padding-bottom:120px;display:flex;flex-direction:column;gap:72px}
-@media (max-width:600px){.sec-in{padding-top:72px;padding-bottom:80px;gap:56px}.hero{padding-top:64px;padding-bottom:64px}}
-.sec-head{display:flex;flex-wrap:wrap;gap:48px 64px;align-items:flex-end}
-.sec-main{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px}
-.tag{display:flex;align-items:center;gap:14px}.tag img{width:52px;height:52px;border-radius:13px}
-.h-sec{font-family:var(--serif);font-weight:600;font-size:clamp(40px,6vw,80px);line-height:1.02;letter-spacing:-.02em}
-.facts{flex:1 1 340px;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px}
-.fact{display:flex;flex-direction:column;gap:6px;padding-top:16px;border-top:1px solid #D9C6AF}
-.fl{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-.facts.brown .fl{color:var(--brown)}.facts.purple .fl{color:var(--purple)}.facts.purple .fact{border-top-color:var(--line)}
-.fv{font-size:16px;line-height:1.45}
-.phone{width:100%;padding:7px;border-radius:42px;background:#3A2E27;box-shadow:0 30px 60px -24px rgba(62,45,35,.28)}
-.phone img{display:block;width:100%;height:auto;aspect-ratio:660/1434;border-radius:35px}
-.phone.cg{background:#092A4A;box-shadow:0 26px 46px -24px rgba(9,42,74,.3)}
-.phone.small{width:210px;max-width:100%}
-.db-panel{position:relative;overflow:hidden;border-radius:40px;background:#F5E1CA;padding:72px 40px 0}
-@media (max-width:600px){.db-panel{padding:40px 16px 0;border-radius:28px}}
-.db-sun{position:absolute;left:50%;top:56%;width:640px;height:640px;margin:-320px 0 0 -320px;border-radius:999px;background:#E9A06C}
-.db-trio{position:relative;max-width:880px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,3vw,40px);align-items:start}
-.db-trio .down{padding-top:72px}
-@media (max-width:600px){.db-trio .down{padding-top:36px}.phone{padding:4px;border-radius:24px}.phone img{border-radius:20px}}
-.db-cap{position:relative;margin:40px auto 0;padding-bottom:36px;text-align:center;font-size:15px;color:#5C4636;max-width:520px}
-.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
-.feat{display:flex;flex-direction:column;gap:22px;padding:28px 28px 32px;border-radius:28px;background:#FDF5EA;border:1px solid #EDD9C0}
-.feat-img{display:flex;justify-content:center;padding:8px 0 4px}
-.feat .phone.small{padding:7px;border-radius:42px}.feat .phone.small img{border-radius:35px}
-.stack8{display:flex;flex-direction:column;gap:8px}.stack26{display:flex;flex-direction:column;gap:26px}
-.h-card{font-family:var(--serif);font-weight:600;font-size:24px;line-height:1.2}
-.p-card{font-size:16px;line-height:1.55;color:#5C4636}
-.feat.wide{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:center;gap:40px;padding:36px 36px 40px}
-.wide-imgs{flex:1 1 444px;display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
-.wide-txt{flex:1 1 380px;gap:14px}.wide-h{font-size:32px;line-height:1.15}
-.wide-list{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:14px}.wide-list li{display:flex;flex-direction:column;gap:4px}.wide-list strong{font-size:16px;color:#3E2D23}
-@media (max-width:600px){.feat.wide{padding:28px 20px 32px;gap:28px}.wide-imgs .phone.small{width:calc(50% - 12px)}}
-.beyond{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:48px;border-radius:40px;background:#2A1F19;color:#F3EBDF}
-.beyond-txt{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:16px}
-.beyond-h{font-family:var(--serif);font-weight:600;font-size:clamp(30px,3.6vw,44px);line-height:1.1}
-.beyond-lead{font-size:17px;line-height:1.55;color:#DCCBB8}
-.beyond-list{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px 28px}
-.beyond-list li{display:flex;flex-direction:column;gap:4px;padding-top:14px;border-top:1px solid rgba(243,235,223,.16)}
-.beyond-list strong{font-size:16px;color:#F3EBDF}.beyond-list span{font-size:15px;line-height:1.5;color:#CDBBA6}
-.beyond-note{font-size:14px;line-height:1.5;color:#B8A28E;margin-top:6px}
-.beyond-imgs{flex:1 1 440px;min-width:0;display:flex;justify-content:center;gap:24px}
-.beyond-imgs .phone{flex:0 1 230px;width:auto;min-width:0;background:#120C09}
-@media (max-width:600px){.beyond{padding:28px 20px;border-radius:28px;gap:32px}.beyond-imgs{gap:12px}}
-.dec{display:flex;flex-direction:column;justify-content:space-between;gap:32px;padding:36px 32px;border-radius:28px;background:#3E2D23;color:#F3EBDF}
-.dec .p-card{color:#DCCBB8}
-.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px}
-.chip{display:flex;flex-direction:column;gap:4px;padding:18px 22px;border-radius:20px;background:#FFF8EE;border:1px solid var(--line)}
-.chip-a{font-family:var(--serif);font-weight:600;font-size:28px;line-height:1.1;color:var(--purple)}
-.chip-b{font-size:14px;color:#665348}
-.block{display:flex;flex-direction:column;gap:32px}
-.h-block{font-family:var(--serif);font-weight:600;font-size:30px}
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:32px 28px}
-.shots.tinted{padding:48px 40px 44px;border-radius:40px;background:#E6EEF5}
-@media (max-width:600px){.shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.shots.tinted{padding:24px 16px;border-radius:28px}}
-.shot{margin:0;display:flex;flex-direction:column;gap:18px}
-.shot figcaption{display:flex;flex-direction:column;gap:6px}
-.st{font-family:var(--serif);font-weight:600;font-size:19px}
-.sb{font-size:15px;line-height:1.5;color:#665348}
-.hoods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
-.hood{display:flex;flex-direction:column;gap:10px;padding:28px;border-radius:24px;background:#092A4A;color:#EEF4FA}
-.hood-k{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#9CC8F0}
-.hood h4{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.25}
-.hood p{font-size:16px;line-height:1.55;color:#C9DAEA}
-.cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding:36px 40px;border-radius:32px;background:#E6EEF5;color:#0D3B66}
-.cta-t{flex:999 1 420px;min-width:0;display:flex;flex-direction:column;gap:8px}
-.cta-h{font-family:var(--serif);font-weight:600;font-size:28px;line-height:1.15}
-.cta-b{font-size:17px;line-height:1.5;color:#3D5F80}
-.cta-btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn-purple,.btn-outline{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px}
-.btn-purple{background:var(--purple);color:#fff}
-.btn-outline{border:2px solid var(--purple);color:var(--purple)}
-.work{gap:56px}
-.work-head{display:flex;flex-direction:column;gap:20px;max-width:760px}
-.h-sec2{font-family:var(--serif);font-weight:600;font-size:clamp(36px,5vw,64px);line-height:1.04;letter-spacing:-.02em}
-.h-block2{font-family:var(--serif);font-weight:600;font-size:26px}
-.work .block{gap:20px}
-.cards{display:grid;gap:20px}
-.cards.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
-.cards.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-.card{display:flex;flex-direction:column;gap:10px;padding:28px;border-radius:24px;background:#FFF8EE;border:1px solid var(--line)}
-.card h4{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.25}
-.card p{font-size:16px;line-height:1.55;color:var(--ink2)}
-.card-m,.card-s{font-size:14px;color:var(--ink3)}
-.card-s{margin-top:auto;padding-top:8px}
-.da{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:center;padding:40px;border-radius:32px;background:#FFF8EE;border:1px solid var(--line)}
-.da-t{display:flex;flex-direction:column;gap:16px;min-width:0}
-.da-k{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brown)}
-.da-h{font-family:var(--serif);font-weight:600;font-size:clamp(28px,3vw,38px);line-height:1.12;letter-spacing:-.01em}
-.da-p{font-size:17px;line-height:1.6;color:var(--ink2)}
-.da-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:4px}
-.da-st{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:18px;background:var(--cream);border:1px solid var(--line)}
-.da-n{font-family:var(--serif);font-weight:600;font-size:24px;line-height:1.1;color:var(--brown)}
-.da-l{font-size:13px;line-height:1.4;color:var(--ink3)}
-.da-tech{font-size:14px;color:var(--ink3)}
-.da-img{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px rgba(59,43,33,.12)}
-.da-img img{display:block;width:100%;height:auto}
-@media (max-width:900px){.da{grid-template-columns:1fr;padding:28px 22px;gap:28px}}
-@media (max-width:600px){.da-stats{grid-template-columns:1fr}.da{border-radius:28px}}
-.card-links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px;font-weight:600}
-.card-links a{display:inline-flex;align-items:center;min-height:32px;color:var(--brown);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-.note{font-size:16px;line-height:1.55;color:var(--ink2)}
-.foot{background:var(--ink);color:var(--cream)}
-.foot-in{padding-top:96px;padding-bottom:64px;display:flex;flex-direction:column;gap:56px}
-.foot-top{display:flex;flex-direction:column;align-items:flex-start;gap:28px}
-.foot-h{max-width:1000px;font-family:var(--serif);font-weight:600;font-size:clamp(36px,5.6vw,72px);line-height:1;letter-spacing:-.02em}
-.btn-light{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;background:var(--cream);color:var(--ink)!important;text-decoration:none;font-weight:600;font-size:18px;max-width:100%}
-.foot-links{display:flex;flex-wrap:wrap;gap:12px}
-.btn-line{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid #8C7766;color:var(--cream);text-decoration:none;font-weight:600;font-size:16px}
-.foot-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;border-top:1px solid #54443A;font-size:14px;color:#BFAE9C}
-:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
-.top{background:rgba(250,242,230,.88);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px)}
-.nav{padding-top:14px;padding-bottom:14px}
-.brand{display:flex;align-items:center;gap:12px;color:var(--ink)}
-.mono{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:999px;background:var(--ink);color:var(--cream);font-family:var(--serif);font-weight:600;font-size:15px;letter-spacing:.02em;flex-shrink:0}
-.brand-t{display:flex;flex-direction:column;gap:1px}
-.brand-n{font-family:var(--serif);font-weight:600;font-size:19px;line-height:1.1}
-.brand-r{font-family:'Inter',system-ui,sans-serif;font-size:12px;font-weight:400;color:var(--ink3)}
-.nav-links{display:flex;flex-wrap:wrap;align-items:center;gap:2px;padding:4px;border-radius:999px;background:#F3E6D3;font-size:15px;font-weight:500}
-.nav-links a{text-decoration:none;padding:8px 14px;border-radius:999px;color:#4A3A2F;transition:background-color .2s}
-.nav-links a:hover{background:#FFF8EE;opacity:1}
-.nav-act{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
-.lang{border-color:#E6D4BC}
-.btn-dark{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;font-size:15px;font-weight:600}
-.hero{padding-top:88px;gap:72px}
-.hero-row{display:flex;flex-wrap:wrap;align-items:center;gap:56px 48px}
-.hero-row .hero-text{flex:999 1 540px;min-width:0;max-width:none}
-.badge{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border-radius:999px;background:#FFF8EE;border:1px solid var(--line);font-size:14px;font-weight:500;color:#4A3A2F}
-.badge i{width:9px;height:9px;border-radius:999px;background:#3E8E5E;box-shadow:0 0 0 4px #DCEFE2;flex-shrink:0}
-.hero-row h1{font-size:clamp(40px,5.4vw,74px)}
-.hero-row .lead{max-width:600px;font-size:19px;line-height:1.6}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
-.btn-hero,.btn-hero2{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px}
-.btn-hero{background:var(--ink);color:var(--cream)!important}
-.btn-hero2{border:1px solid #CDB89F;color:var(--ink)}
-.stack{display:flex;flex-direction:column;gap:10px;padding-top:8px}
-.stack-l,.cards-l{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
-.stack .chips{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;color:#4A3A2F}
-.stack .chips span{padding:6px 12px;border-radius:999px;background:#F3E6D3}
-.collage{flex:1 1 400px;min-width:0;position:relative;height:clamp(440px,46vw,600px)}
-.collage .disk{position:absolute;border-radius:999px;aspect-ratio:1/1}
-.collage .d1{left:0;bottom:4%;width:62%;background:#F5E1CA}
-.collage .d2{right:0;top:2%;width:54%;background:#E6EEF5}
-.collage .ph{position:absolute;width:44%;padding:6px;border-radius:36px;background:#3A2E27;box-shadow:0 34px 60px -26px rgba(62,45,35,.45)}
-.collage .ph img{display:block;width:100%;height:auto;aspect-ratio:660/1434;border-radius:30px}
-.collage .p1{left:6%;top:9%;transform:rotate(-6deg)}
-.collage .p2{right:6%;top:2%;transform:rotate(5deg)}
-.hero-sel{display:flex;flex-direction:column;gap:16px}
-@media (max-width:600px){.hero{padding-top:56px}.collage{height:clamp(380px,110vw,520px)}.collage .ph{padding:4px;border-radius:26px}.collage .ph img{border-radius:22px}.nav-links{order:3;width:100%;justify-content:space-between}.top{position:static}}
-.kicker.green{color:var(--green)}.facts.green .fl{color:var(--green)}
-.ts-icon{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:13px;background:#1C2523;flex-shrink:0}
-.ts-icon svg{width:70%;height:70%}
-.pcard .ts-icon{width:72px;height:72px;border-radius:18px}
-.pcard.ts{background:#E4EEE7;color:#1F3B33}.pcard.ts .pc-s{color:#3E5D54}.pcard.ts .pc-a{background:var(--green);color:#fff}
-.chips.ts .chip{background:#F4F8F3;border-color:#D8E6DC}.chips.ts .chip-a{color:var(--green)}
-.bw{border-radius:14px;background:#0E1112;overflow:hidden;box-shadow:0 30px 60px -28px rgba(20,30,28,.55);border:1px solid #2A3230}
-.bw-bar{display:flex;align-items:center;gap:6px;height:26px;padding:0 12px;background:#1A1F20}
-.bw-bar i{width:9px;height:9px;border-radius:999px;background:#3A4341}
-.bw-bar span{margin-left:10px;font-size:11px;color:#8A9693;letter-spacing:.02em}
-.bw img{display:block;width:100%;height:auto}
-.ts-stage{position:relative;padding:56px 48px 40px;border-radius:40px;background:#1F2A27;overflow:hidden}
-.ts-stage:before{content:"";position:absolute;right:-12%;top:-30%;width:60%;aspect-ratio:1/1;border-radius:999px;background:radial-gradient(closest-side,rgba(127,217,180,.18),transparent)}
-.ts-grid{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,2.4fr);gap:28px;align-items:start}
-.ts-book{border-radius:18px;overflow:hidden;border:1px solid #2A3230;box-shadow:0 30px 60px -28px rgba(0,0,0,.6);margin-top:48px}
-.ts-book img{display:block;width:100%;height:auto}
-.ts-cap{position:relative;margin-top:24px;font-size:15px;color:#B9C8C2}
-.ts-feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-.ts-feat{margin:0;display:flex;flex-direction:column;gap:18px;padding:24px;border-radius:28px;background:#F4F8F3;border:1px solid #D8E6DC}
-.ts-feat.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr);align-items:center;gap:32px}
-.ts-feat figcaption{display:flex;flex-direction:column;gap:6px}
-.ts-feat .st{font-family:var(--serif);font-weight:600;font-size:22px;color:#1F3B33}
-.ts-feat .sb{font-size:16px;line-height:1.55;color:#4A5C56}
-.ts-meas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
-.ts-row{display:flex;flex-direction:column;gap:12px;padding:24px 26px;border-radius:24px;background:#FFF8EE;border:1px solid var(--line)}
-.ts-row-l{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
-.ts-bars{display:flex;flex-direction:column;gap:8px}
-.ts-bar{display:grid;grid-template-columns:78px minmax(0,1fr);align-items:center;gap:12px;font-size:14px;color:var(--ink3)}
-.ts-bar b{display:flex;align-items:center;height:30px;padding:0 12px;border-radius:999px;font-weight:600;font-size:15px;white-space:nowrap;min-width:max-content}
-.ts-bar.old b{background:#EFE3D3;color:#7B6555}
-.ts-bar.new b{background:var(--green);color:#fff}
-.ts-note{font-size:15px;line-height:1.55;color:var(--ink3)}
-.hoods.ts .hood{background:#1F2A27;color:#EEF4F1}.hoods.ts .hood-k{color:#8FD6B8}.hoods.ts .hood p{color:#C8D6D0}
-.cta.ts{background:#E4EEE7;color:#1F3B33}.cta.ts .cta-b{color:#3E5D54}
-.btn-green{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px;background:var(--green);color:#fff}
-.btn-outline.green{border-color:var(--green);color:var(--green)}
-.collage .bw.p3{position:absolute;left:8%;bottom:0;width:74%;transform:rotate(-2.5deg);z-index:3;border-radius:12px}
-.collage .bw.p3 .bw-bar{height:18px;padding:0 9px;gap:4px}.collage .bw.p3 .bw-bar i{width:6px;height:6px}
-.collage .d3{left:30%;bottom:-2%;width:38%;background:#E4EEE7}
-@media (max-width:900px){.ts-grid{grid-template-columns:1fr}.ts-book{display:none}.ts-meas{grid-template-columns:1fr}.ts-feat.wide{grid-template-columns:1fr}}
-@media (max-width:600px){.ts-stage{padding:24px 14px 20px;border-radius:28px}.ts-feats{grid-template-columns:1fr;gap:18px}.ts-feat{padding:16px;border-radius:22px}.bw{border-radius:10px}.bw-bar{height:20px}.ts-row{padding:20px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.kicker.sk{color:#E5432E}.facts.sk .fl{color:#E5432E}.phone.sk{background:#221D3B;box-shadow:0 26px 46px -24px rgba(34,29,59,.35)}.shots.tinted.sk{background:#ECE8F6}.sk-note{margin-top:16px;font-size:15px;line-height:1.5;color:var(--ink3)}.cta.db{background:#F3E6D8;color:#4A2E1C}.cta.db .cta-b{color:#7B5A44}.cta.db{margin-top:48px}.cta.sk{background:#221D3B;color:#FFF6E8}.cta.sk .cta-b{color:#D6D0EA}.btn-brown,.btn-sk{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px}.btn-brown{background:var(--brown);color:#fff}.btn-sk{background:#F7C843;color:#221D3B}
+
+/* Üst menü */
+.nav{display:flex;align-items:center;gap:4px 26px;min-height:60px}
+.brand{font:700 20px/1 var(--display);text-decoration:none;margin-right:auto;padding:12px 0}
+.nav>a:not(.brand){display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}
+.nav>a:hover{text-decoration:underline!important}
+.lang{display:flex}
+.lang button{min-width:40px;min-height:44px;border:0;background:none;cursor:pointer;font-weight:600;font-size:15px;color:var(--ink-soft)}
+.lang button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+@media (max-width:640px){.nav{gap:4px 16px}.nav>.wide-only{display:none!important}}
+
+/* Ortak parçalar */
+h1{font-weight:800;font-size:clamp(38px,4.6vw,60px);line-height:1;letter-spacing:-.03em}
+h2{font-weight:800;font-size:clamp(26px,2.6vw,34px);line-height:1.1;letter-spacing:-.02em}
+h3{font-weight:700;font-size:20px;line-height:1.2}
+.lead{font-size:18px;max-width:34em}
+.m{font-size:14px;color:var(--ink-soft)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;background:var(--violet);color:#fff}
+.btn:hover{text-decoration:underline}
+.link{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--violet);font-weight:600;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px;cursor:pointer}
+.link:hover{text-decoration-thickness:2px}
+.sect{padding-block:clamp(40px,4.4vw,60px)}
+
+/* Giriş */
+.hero{background:var(--lilac)}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px clamp(40px,7vw,104px);align-items:center;padding-block:20px 40px}
+.hero .lead{margin:20px 0 24px}
+@media (max-width:860px){.hero-in{grid-template-columns:1fr;padding-block:24px 36px}.hero .game{display:none}}
+/* Girişteki mini bulmaca */
+.game{--c:calc(100% / 6);width:100%;max-width:400px;justify-self:end}
+.frame{position:relative;padding:16px;border-radius:26px;background:#0B1730}
+.board{position:relative;aspect-ratio:6/5;border-radius:12px;background-color:var(--board);background-image:linear-gradient(#0B1730 3px,transparent 3px),linear-gradient(90deg,#0B1730 3px,transparent 3px);background-size:calc(100%/6) calc(100%/5);background-position:-1.5px -1.5px}
+.gate{position:absolute;border-radius:7px}
+.gate.p{background:var(--purple);left:16.667%;width:66.667%;top:-15px;height:11px}
+.gate.y{background:var(--yellow);right:-15px;width:11px;top:60%;height:40%}
+.piece{position:absolute;left:0;top:0;width:calc(100%/6);height:20%;padding:0;border:0;background:none;cursor:grab;touch-action:none;transition:transform .11s ease-out;-webkit-tap-highlight-color:transparent}
+.piece:active{cursor:grabbing}
+.piece:focus-visible{outline:none}
+.piece:focus-visible .cell{box-shadow:0 0 0 3px #fff}
+.cell{position:absolute;width:100%;height:100%;padding:2.5px}
+.cell i{position:relative;display:block;width:100%;height:100%;border-radius:20%;background:var(--k);box-shadow:inset 0 -.32em 0 rgba(0,0,0,.2),inset 0 .16em 0 rgba(255,255,255,.32)}
+.cell i:after{content:"";position:absolute;inset:22% 25% 28%;border-radius:50%;background:rgba(255,255,255,.17)}
+.cell svg{position:absolute;inset:26% 30% 32%;width:40%;height:42%;z-index:1;fill:#fff}
+.stone{position:absolute;width:calc(100%/6);height:20%;padding:2.5px}
+.stone i{display:block;height:100%;border-radius:20%;background:#3A4B6B;box-shadow:inset 0 -.32em 0 rgba(0,0,0,.25)}
+.piece.pop .cell i{animation:pop .32s ease-out}
+.piece.out{transition:transform .42s cubic-bezier(.5,0,.9,.5),opacity .42s;opacity:0;pointer-events:none}
+.piece.nudge{animation:nudge 1.1s 1s ease-in-out 2}
+@keyframes pop{40%{transform:scale(1.14)}}
+@keyframes nudge{50%{margin-left:10px}}
+.game-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 20px;margin-top:8px;font-size:15px;min-height:48px}
+.game-foot p{flex:1 1 200px}
+.game-foot button{min-height:44px;border:0;background:none;cursor:pointer;padding:0;font-weight:600;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+.prize{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:5%;z-index:3}
+.prize[hidden]{display:none}
+.prize a{width:24%;border-radius:22%;animation:drop .5s cubic-bezier(.2,1.3,.4,1) both}
+.prize a:nth-child(2){animation-delay:.09s}.prize a:nth-child(3){animation-delay:.18s}
+.prize a:hover img{transform:translateY(-6px)}
+.prize a:focus-visible{outline-color:#fff}
+.prize img{width:100%;border-radius:22%;transition:transform .2s ease-out}
+@keyframes drop{from{opacity:0;transform:translateY(-120%)}}
+html:not(.js) .game{display:none}
+@media (max-width:860px){.game{justify-self:stretch;max-width:520px}.frame{padding:16px}}
+
+
+/* Projeler */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:22px}
+.card{display:grid;grid-template-columns:minmax(0,1fr) 168px;grid-template-rows:minmax(0,1fr);gap:20px;height:272px;padding:24px 28px 0;border-radius:20px;background:var(--tint);overflow:hidden}
+.card>div{display:flex;flex-direction:column;gap:10px;padding-bottom:16px}
+.card h3{display:flex;align-items:center;gap:12px;font-size:22px}
+.ico{width:40px;height:40px;border-radius:10px;flex:none}
+.card .acts{margin-top:auto}
+.shot{width:168px;border-radius:18px 18px 0 0;border:4px solid var(--ink);border-bottom:0}
+html:not(.js) [data-open]{display:none}
+@media (max-width:1180px){.cards{grid-template-columns:1fr}}
+@media (max-width:680px){.card{grid-template-columns:minmax(0,1fr) 92px;gap:16px;grid-template-rows:auto;height:auto;padding:20px 20px 0}.shot{width:92px;height:200px;object-fit:cover;object-position:top;border-width:3px;border-radius:12px 12px 0 0;align-self:end}}
+
+/* Deneyim ve diğer projeler */
+.exp{border-top:1px solid var(--rule)}
+.two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:22px}
+.two li{display:flex;flex-direction:column;gap:6px}
+.two h3{font-size:18px}
+.two p:not(.m){font-size:15px;line-height:1.5}
+.two .acts{margin-top:auto}
+@media (max-width:900px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.two{grid-template-columns:1fr}}
+
+/* İletişim */
+.foot{background:var(--lilac)}
+.foot-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 40px;padding-block:36px}
+.foot p{margin-top:6px;color:var(--ink-soft)}
+
+/* Ayrıntı penceresi */
+dialog{width:min(1000px,calc(100vw - 24px));max-width:none;max-height:min(880px,calc(100dvh - 24px));padding:0;border:0;border-radius:20px;color:var(--ink);background:#fff;overscroll-behavior:contain}
+dialog::backdrop{background:rgba(29,21,51,.6)}
+.dlg{padding:0 clamp(20px,4vw,40px) 36px}
+.dlg-top{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:16px 0 10px;background:#fff}
+.dlg .m{margin:8px 0 12px;font-size:15px}
+.screens{margin:24px calc(clamp(20px,4vw,40px)*-1) 0;overflow-x:auto}
+.screens ol{display:flex;gap:20px;width:max-content;padding:2px clamp(20px,4vw,40px) 16px}
+.screens li{width:210px}.screens.land li{width:min(78vw,440px)}
+.screens img{width:100%;border-radius:18px;border:1px solid var(--rule)}.screens.land img{border-radius:10px}
+.screens.land figure{aspect-ratio:8/5;display:flex;align-items:center;background:#0B0E11;border-radius:10px}
+.screens h3{margin:12px 0 4px;font-size:17px}.screens p{font-size:15px;color:var(--ink-soft)}
+.sub{font-size:22px}
+.measure,.built{margin-top:32px}
+.measure p{margin:6px 0 12px;font-size:15px;color:var(--ink-soft);max-width:44em}
+.measure table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.measure th{font-weight:400;text-align:left;padding:9px 10px 9px 0}
+.measure td{text-align:right;padding:9px 0 9px 10px;white-space:nowrap}
+.measure thead th+th{text-align:right;padding-right:0}
+.measure td:last-child{font-weight:600;color:var(--violet)}
+.measure tbody tr{border-top:1px solid var(--rule)}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px 36px;margin-top:14px}
+.notes h3{font-size:17px;margin-bottom:4px}.notes p{font-size:15px;color:var(--ink-soft)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top"><nav aria-label="Main" class="wrap nav">
-<a href="#top" class="brand"><span class="mono" aria-hidden="true">AÇ</span><span class="brand-t"><span class="brand-n">Ayşe Çetin</span><span class="brand-r" data-i18n="navRole">Frontend &amp; mobile developer</span></span></a>
-<div class="nav-links"><a href="#tickstream">Tickstream</a><a href="#daily-brew">Daily Brew</a><a href="#color-gates">Color Gates</a><a href="#sanik-kim">Sanık Kim?</a><a data-i18n="navWork" href="#work">Other work</a></div>
-<div class="nav-act">
-<div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="tr" aria-pressed="false">TR</button></div>
-<a class="btn-dark" href="mailto:aysecetiw@icloud.com"><span data-i18n="navContact">Get in touch</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-</div></nav></header>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <main id="main">
-<section id="top" class="wrap hero">
-<div class="hero-row">
-<div class="hero-text">
-<span class="badge"><i aria-hidden="true"></i><span data-i18n="heroBadge">Open to junior frontend and React Native roles</span></span>
-<h1 data-i18n="heroTitle">I design and build web, mobile and game products, from first sketch to release.</h1>
-<p class="lead" data-i18n="heroLead">Three of them are below: Tickstream, a live crypto market screen I measured and rebuilt until it held 60 FPS; Daily Brew, a habits-and-focus app with a pixel café and home-screen widgets; and Color Gates, a timed color-mixing puzzle with 10,000 levels. After them comes Sanık Kim?, a party game for one phone. Daily Brew, Color Gates and Sanık Kim? are all on the App Store. For each one I made the product decisions, the interface and the code. Further down: two internships and other projects.</p>
-<div class="hero-ctas"><a class="btn-hero" href="#tickstream"><span data-i18n="heroCtaWork">See the work</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a><a class="btn-hero2" data-i18n="footCv" data-i18n-href="cvHref" href="Ayse_Cetin_CV.pdf">Download CV (PDF)</a></div>
-<div class="stack"><span class="stack-l" data-i18n="heroStackLabel">What I build with</span><div class="chips"><span>TypeScript</span><span>React Native · Expo</span><span>Next.js · Capacitor</span><span>Phaser 3 · HTML5</span><span>React · Zustand · WebSocket</span><span>Node · SQLite</span></div></div>
+<div class="hero" id="top"><header><nav class="wrap nav" aria-label="Main" data-i18n-aria="navLabel">
+<a class="brand" href="#top" translate="no">Ayşe Çetin</a>
+<a class="wide-only" href="#work" data-i18n="navWork">Projects</a><a class="wide-only" href="#experience" data-i18n="navExp">Experience</a><a href="#contact" data-i18n="navContact">Contact</a>
+<div class="lang" role="group" aria-label="Language" data-i18n-aria="langLabel"><button type="button" data-lang="en" aria-pressed="true" lang="en" aria-label="English">EN</button><button type="button" data-lang="tr" aria-pressed="false" lang="tr" aria-label="Türkçe">TR</button></div>
+</nav></header>
+<div class="wrap hero-in"><div>
+<h1 data-i18n="h1">I design, build and ship apps.</h1>
+<p class="lead" data-i18n="lead">I’m Ayşe, a frontend and mobile developer working in React, React Native and TypeScript. Three of my apps are on the App Store, and I’m looking for a junior frontend or React Native role.</p>
+<div class="acts"><a class="btn" href="mailto:aysecetiw@icloud.com" data-i18n="mail">Email me</a><a class="link" href="Ayse_Cetin_CV.pdf" data-tr-href="Ayse_Cetin_CV_TR.pdf" data-i18n="cv">Download my CV (PDF)</a><a class="link" href="https://www.linkedin.com/in/ayseecetin/" translate="no">LinkedIn</a><a class="link" href="https://github.com/aysecetin" translate="no">GitHub</a></div>
 </div>
-<div class="collage">
-<div class="disk d1" aria-hidden="true"></div><div class="disk d2" aria-hidden="true"></div><div class="disk d3" aria-hidden="true"></div>
-<div class="ph p1"><img src="assets/db-home.webp" alt="Daily Brew home screen: the pixel carafe is half full, 2 of 4 recipes brewed, with this week’s café cups below" data-i18n-alt="altDb1" width="660" height="1434"></div>
-<div class="ph p2"><img src="assets/cg-board.webp" alt="Level 40 board with a 1:01 timer, drop pieces, keys and colored gates" data-i18n-alt="altCg2" width="660" height="1434"></div>
-<div class="bw p3"><div class="bw-bar"><i></i><i></i><i></i></div><img src="assets/ts-live.webp" alt="Tickstream dashboard with live Coinbase prices, the performance panel and a BTC chart" data-i18n-alt="tsAlt" width="1600" height="1000"></div>
+<div class="game" role="group" aria-label="Mini puzzle" data-i18n-aria="gLabel">
+<div class="frame"><div class="board" id="board"><span class="gate p"></span><span class="gate y"></span><div class="prize" id="prize" hidden><a href="https://apps.apple.com/app/daily-brew/id6825272465"><img src="assets/db-icon.webp" width="144" height="144" alt="Daily Brew"></a><a href="https://apps.apple.com/app/color-gates-puzzle/id6821703067"><img src="assets/cg-icon.webp" width="144" height="144" alt="Color Gates"></a><a href="https://apps.apple.com/app/san%C4%B1k-kim/id6846457951"><img src="assets/sk-icon.webp" width="144" height="144" alt="Sanık Kim?"></a></div></div></div>
+<div class="game-foot"><p id="say" aria-live="polite"></p><button type="button" id="again" data-i18n="gAgain">Start over</button></div>
 </div>
-</div>
-<div class="hero-sel"><span class="cards-l" data-i18n="heroCardsLabel">Selected work</span>
-<div class="hero-cards">
-<a href="#tickstream" class="pcard ts"><span class="ts-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M9 31l8-9 6 5 7-11 9 8" stroke="#7FD9B4" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="39" cy="24" r="3.4" fill="#F2B880"/></svg></span><div><span class="pc-t">Tickstream</span><span class="pc-s" data-i18n="tsCardSub">Live market dashboard · Next.js, React</span></div><span class="pc-a"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-<a href="#daily-brew" class="pcard db"><img src="assets/db-icon.webp" alt="" width="72" height="72"><div><span class="pc-t">Daily Brew</span><span class="pc-s" data-i18n="dbCardSub">Habits, focus & widgets · Expo, React Native</span></div><span class="pc-a"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-<a href="#color-gates" class="pcard cg"><img src="assets/cg-icon.webp" alt="" width="72" height="72"><div><span class="pc-t">Color Gates</span><span class="pc-s" data-i18n="cgCardSub">Puzzle game · Next.js, Capacitor</span></div><span class="pc-a"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-</div>
-</div></section>
-
-<section id="tickstream" class="sec" aria-labelledby="ts-title"><div class="wrap sec-in">
-<div class="sec-head"><div class="sec-main">
-<div class="tag"><span class="ts-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M9 31l8-9 6 5 7-11 9 8" stroke="#7FD9B4" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="39" cy="24" r="3.4" fill="#F2B880"/></svg></span><span class="kicker green">01 · <span translate="no">Tickstream</span></span></div>
-<h2 class="h-sec" data-i18n="tsTitle" id="ts-title">A live market screen that keeps up with the firehose.</h2><p class="lead" data-i18n="tsLead">Tickstream streams 20 crypto pairs from Coinbase with a live order book, a price chart, price alerts and play-money trading. I built a naive version first, measured it at 8.5–10 FPS on a slowed-down CPU, then rebuilt the render path until it held 60 FPS at 1,000 updates a second.</p></div>
-<div class="facts green"><div class="fact"><span class="fl" data-i18n="lRole">Role</span><span class="fv" data-i18n="tsRole">Design, frontend and performance work</span></div><div class="fact"><span class="fl" data-i18n="lStack">Stack</span><span class="fv" translate="no">Next.js 16, React 19, TypeScript, Zustand</span></div><div class="fact"><span class="fl" data-i18n="tsLData">Data</span><span class="fv" data-i18n="tsData">Coinbase public WebSocket and REST, no API keys</span></div><div class="fact"><span class="fl" data-i18n="tsLTests">Tests</span><span class="fv" data-i18n="tsTests">201 tests in 19 files, Vitest, TypeScript strict</span></div></div>
-</div>
-<div class="chips ts"><div class="chip"><span class="chip-a">60 FPS</span><span class="chip-b" data-i18n="tsC1b">at 1,000 msg/s on a 6× slower CPU, was 8.5–10</span></div><div class="chip"><span class="chip-a" data-i18n="tsC2a">19–27 ms</span><span class="chip-b" data-i18n="tsC2b">average latency, was 430 ms</span></div><div class="chip"><span class="chip-a" data-i18n="tsC3a">0.5</span><span class="chip-b" data-i18n="tsC3b">row renders per message, was 20</span></div><div class="chip"><span class="chip-a" data-i18n="tsC4a">34,000</span><span class="chip-b" data-i18n="tsC4b">order book levels for BTC, kept sorted</span></div></div>
-<div class="ts-stage"><div class="ts-grid"><div class="bw"><div class="bw-bar"><i></i><i></i><i></i><span translate="no">tickstream-azure.vercel.app</span></div><img src="assets/ts-live.webp" width="1600" height="1000" loading="lazy" decoding="async" data-i18n-alt="tsAlt" alt="Tickstream dashboard with live Coinbase prices, the performance panel and a BTC chart"></div><figure class="ts-book" style="margin-left:0;margin-right:0;margin-bottom:0"><img src="assets/ts-book.webp" width="728" height="1634" loading="lazy" decoding="async" data-i18n-alt="tsAltBook" alt="ETH order book with depth bars, the spread and a 24-hour chart"></figure></div><p class="ts-cap" data-i18n="tsStageCap">Live Coinbase data: the performance panel, the watchlist, a 24-hour chart and the order book with depth bars.</p></div>
-<div class="block"><h3 class="h-block" data-i18n="tsDoTitle">Built to be tested, not just shown</h3><div class="ts-feats"><figure class="ts-feat"><div class="bw"><div class="bw-bar"><i></i><i></i><i></i><span translate="no">tickstream-azure.vercel.app</span></div><img src="assets/ts-sim.webp" width="1400" height="875" loading="lazy" decoding="async" data-i18n-alt="tsAltSim" alt="Simulator at 1,000 messages a second holding 60 FPS, with a simulated-data banner"></div><figcaption><span class="st" data-i18n="tsF1t">A simulator to stress it</span><span class="sb" data-i18n="tsF1b">A slider pushes 10 to 1,000 messages a second, each in its own task like a real socket, so the numbers don’t flatter the code. Simulated prices are always labeled, and the chart and book hide.</span></figcaption></figure><figure class="ts-feat"><div class="bw"><div class="bw-bar"><i></i><i></i><i></i><span translate="no">tickstream-azure.vercel.app</span></div><img src="assets/ts-stale.webp" width="1400" height="875" loading="lazy" decoding="async" data-i18n-alt="tsAltStale" alt="Connection lost: prices dimmed, a paused notice and a reconnect countdown"></div><figcaption><span class="st" data-i18n="tsF2t">Honest when the connection drops</span><span class="sb" data-i18n="tsF2b">Prices dim and show their age, the badge counts down to the next retry, and a Drop connection button lets you watch it recover.</span></figcaption></figure><figure class="ts-feat wide"><div class="bw" style="box-shadow:none"><img src="assets/ts-portfolio.webp" width="1400" height="420" loading="lazy" decoding="async" data-i18n-alt="tsAltPf" alt="Simulated portfolio with ETH and BTC positions, average cost and unrealized P&amp;L"></div><figcaption><span class="st" data-i18n="tsF3t">Play-money trading</span><span class="sb" data-i18n="tsF3b">A market order walks the live order book to estimate the fill price and its impact, then fills a $10,000 practice account. The portfolio tracks average cost and profit at live prices.</span></figcaption></figure></div></div>
-<div class="block"><h3 class="h-block" data-i18n="tsMeasTitle">Measured before and after</h3><div class="ts-meas"><div class="ts-row"><span class="ts-row-l" data-i18n="tsM1">Frames per second</span><div class="ts-bars"><div class="ts-bar old"><span data-i18n="tsNaive">Naive</span><b style="width:17%" data-i18n="tsBv1">8.5–10</b></div><div class="ts-bar new"><span data-i18n="tsShipped">Shipped</span><b style="width:100%">60</b></div></div></div><div class="ts-row"><span class="ts-row-l" data-i18n="tsM2">Average latency</span><div class="ts-bars"><div class="ts-bar old"><span data-i18n="tsNaive">Naive</span><b style="width:100%">430 ms</b></div><div class="ts-bar new"><span data-i18n="tsShipped">Shipped</span><b style="width:9%">19–27 ms</b></div></div></div><div class="ts-row"><span class="ts-row-l" data-i18n="tsM3">Row renders per message</span><div class="ts-bars"><div class="ts-bar old"><span data-i18n="tsNaive">Naive</span><b style="width:100%">20</b></div><div class="ts-bar new"><span data-i18n="tsShipped">Shipped</span><b style="width:8%" data-i18n="tsBv3">0.5</b></div></div></div><div class="ts-row"><span class="ts-row-l" data-i18n="tsM4">Messages handled per second</span><div class="ts-bars"><div class="ts-bar old"><span data-i18n="tsNaive">Naive</span><b style="width:64%">574–666</b></div><div class="ts-bar new"><span data-i18n="tsShipped">Shipped</span><b style="width:100%" data-i18n="tsBv4">997–1,000</b></div></div></div></div><p class="ts-note" data-i18n="tsMeasNote">1,000 msg/s with Chrome’s 6× CPU slowdown, which approximates a low-end phone. Ranges are across separate runs; the README has the method and raw numbers.</p></div>
-<div class="block"><h3 class="h-block" data-i18n="hoodTitle">Under the hood</h3><div class="hoods ts"><article class="hood"><span class="hood-k" translate="no">requestAnimationFrame</span><h4 data-i18n="tsU1t">One flush per frame</h4><p data-i18n="tsU1b">Updates collect in a map that keeps only the latest tick per coin. One animation frame hands the batch to the store, so the work follows the screen, not the message rate.</p></article><article class="hood"><span class="hood-k" translate="no">Zustand</span><h4 data-i18n="tsU2t">Only the changed row renders</h4><p data-i18n="tsU2b">Each row subscribes to its own coin, and unchanged rows keep their object identity. A message now costs about half a row render instead of twenty.</p></article><article class="hood"><span class="hood-k" data-i18n="tsU3k">Binary search</span><h4 data-i18n="tsU3t">A 34,000-level order book</h4><p data-i18n="tsU3b">Each side is a sorted array updated with binary search, and the panel re-renders only when the visible top ten change.</p></article><article class="hood"><span class="hood-k" translate="no">WebSocket</span><h4 data-i18n="tsU4t">Reconnects on its own</h4><p data-i18n="tsU4b">Exponential backoff with jitter, a 10-second silence watchdog and resubscription, in a socket class that knows nothing about React or Coinbase.</p></article></div></div>
-<div class="cta ts"><div class="cta-t"><span class="cta-h" data-i18n="tsCtaTitle">Open it in the browser</span><span class="cta-b" data-i18n="tsCtaBody">The live demo runs on real Coinbase data. Turn the simulator up to 1,000 msg/s, then press Drop connection.</span></div>
-<div class="cta-btns"><a class="btn-green" href="https://tickstream-azure.vercel.app/"><span data-i18n="lnkLive">Live demo</span> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="btn-outline green" href="https://github.com/aysecetin/tickstream"><span data-i18n="tsCode">Code and case study</span> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div></div>
-</div></section>
-
-<section id="daily-brew" class="sec" aria-labelledby="db-title"><div class="wrap sec-in">
-<div class="sec-head"><div class="sec-main">
-<div class="tag"><img src="assets/db-icon.webp" width="52" height="52" data-i18n-alt="dbIconAlt" alt="Daily Brew app icon"><span class="kicker brown">02 · Daily Brew</span></div>
-<h2 class="h-sec" data-i18n="dbTitle" id="db-title">Habits, focus and a little café.</h2><p class="lead" data-i18n="dbLead">Daily Brew began as a habit tracker and grew into a daily ritual. Habits are recipes that fill a glass carafe, focus sessions put cups on the counter of your own pixel café, and widgets, the Lock Screen and the Dynamic Island keep the day in view without opening the app.</p></div>
-<div class="facts brown"><div class="fact"><span class="fl" data-i18n="lRole">Role</span><span class="fv" data-i18n="dbRole">Product, UI and development</span></div><div class="fact"><span class="fl" data-i18n="lStack">Stack</span><span class="fv">Expo, React Native, TypeScript</span></div><div class="fact"><span class="fl" data-i18n="lPlatform">Platform</span><span class="fv" data-i18n="dbPlatform">iOS (on the App Store) and Android, offline-first; widgets and Live Activities on iOS</span></div><div class="fact"><span class="fl" data-i18n="lLangs">Languages</span><span class="fv" data-i18n="dbLangs">Turkish, English, German</span></div></div>
-</div>
-<div class="db-panel"><div class="db-sun" aria-hidden="true"></div><div class="db-trio">
-<div class="down"><div class="phone"><img src="assets/db-home.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altDb1" alt="Daily Brew home screen: the pixel carafe is half full, 2 of 4 recipes brewed, with this week’s café cups below"></div></div><div><div class="phone"><img src="assets/db-timer.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altDb3" alt="Focus timer for Writing a report: 6:11 left, pour 3 of 3, a cup and saucer in the middle"></div></div><div class="down"><div class="phone"><img src="assets/db-dark.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altDb2" alt="Your Café screen in dark theme"></div></div>
-</div><p class="db-cap" data-i18n="dbPanelCap">Home, the focus timer and the café in dark theme.</p></div>
-<div class="feats">
-<article class="feat wide"><div class="wide-imgs"><div class="phone small"><img src="assets/db-cafe.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altDb9" alt="Your Café screen: a pixel coffee shop named Corner Café, its counter lined with this week’s cups"></div><div class="phone small"><img src="assets/db-picker.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altDb10" alt="Focus sheet: pick an origin, a cup, a drink and a length on a 5-minute ruler"></div></div><div class="stack8 wide-txt"><span class="kicker brown" data-i18n="cafeKicker">New · The café</span><h3 class="h-card wide-h" data-i18n="f6t">Focus fills your own café</h3><p class="p-card" data-i18n="f6b">Start a focus session and a cup fills on the timer. When it ends, the cup lands on the counter of a small pixel café that carries the name you write on its sign.</p><ul class="wide-list"><li><strong data-i18n="k1t">Longer focus, richer cup</strong><span class="p-card" data-i18n="k1b">Full at 10 minutes, foamy at 25, served with a treat at 50. Every full hour is a cup of its own, and stopping before halfway spills it.</span></li><li><strong data-i18n="k2t">Your cup, your drink</strong><span class="p-card" data-i18n="k2b">Mugs, tea glasses, cup and saucer; filter, Turkish coffee, Turkish tea, matcha, and salep in winter. New ones unlock as you focus.</span></li><li><strong data-i18n="k3t">A year on one wall</strong><span class="p-card" data-i18n="k3b">Day, week, month and year views. In the year view each month is a shelf that fills with cups.</span></li></ul></div></article>
-<article class="feat"><div class="feat-img"><div class="phone small"><img src="assets/db-recipes.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altDb4" alt="Today’s recipes: Reading, Morning walk, Coding practice, Drink water 6 of 8 glasses, with Call family resting today"></div></div><div class="stack8"><h3 class="h-card" data-i18n="f1t">Every habit is a recipe</h3><p class="p-card" data-i18n="f1b">A recipe has a name, a goal and either set days or a weekly count, like three times a week; one-tap habits, counters and timed brews share the same list. Each keeps its own streak: rest days don’t break it, and once a month a “wet filter” pass forgives a missed day.</p></div></article><article class="feat"><div class="feat-img"><div class="phone small"><img src="assets/db-report.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altDb5" alt="Tasting Report: 8 h 28 min of focus this week, per-day bars, time per focus and a year of brews"></div></div><div class="stack8"><h3 class="h-card" data-i18n="f2t">Where the time went</h3><p class="p-card" data-i18n="f2b">The Tasting Report shows the week’s focus by day and by session, the longest brew and any spilled ones, and a whole year of brews on one grid.</p></div></article><article class="feat"><div class="feat-img"><div class="phone small"><img src="assets/db-tasting.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altDb6" alt="Taste today: body, acidity and balance ratings with a short note"></div></div><div class="stack8"><h3 class="h-card" data-i18n="f3t">A tasting note for the day</h3><p class="p-card" data-i18n="f3b">A short evening check-in borrowed from coffee cupping: body, acidity and balance, plus a line of notes.</p></div></article><article class="feat"><div class="feat-img"><div class="phone small"><img src="assets/db-share.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altDb7" alt="Share card showing a 331-day Daily Brew streak"></div></div><div class="stack8"><h3 class="h-card" data-i18n="f4t">Made to be shared</h3><p class="p-card" data-i18n="f4b">A story-ready card with your streak, copied in one tap and pasted straight into an Instagram story.</p></div></article><article class="feat"><div class="feat-img"><div class="phone small"><img src="assets/db-complete.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altDb8" alt="Day complete: the carafe is full at 100% with a Perfect Brew badge"></div></div><div class="stack8"><h3 class="h-card" data-i18n="f5t">A finished day</h3><p class="p-card" data-i18n="f5b">When every recipe is brewed the carafe fills to 100%, steam rises from the cup and the day is marked a perfect brew. From there you can edit the tasting note or share your streak.</p></div></article>
-<article class="dec"><span class="kicker peach" data-i18n="decKicker">Product decisions</span><div class="stack26"><div class="stack8"><h3 class="h-card" data-i18n="d1t">Ads stay out of the ritual</h3><p class="p-card" data-i18n="d1b">The app is free with AdMob banners, but only on the Report and Settings screens. The home screen and the timer never show an ad, and there are no full-screen ads.</p></div><div class="stack8"><h3 class="h-card" data-i18n="d2t">No account needed</h3><p class="p-card" data-i18n="d2b">Everything works offline and records stay on the phone, with a JSON export whenever you want it. The timer keeps running in the background and a notification arrives when time is up.</p></div></div></article>
-</div>
-<div class="beyond"><div class="beyond-txt"><span class="kicker peach" data-i18n="byKicker">Beyond the app</span><h3 class="beyond-h" data-i18n="byTitle">Your day, without opening the app.</h3><p class="beyond-lead" data-i18n="byLead">Daily Brew also lives on the Home Screen, the Lock Screen and in the Dynamic Island. Everything is drawn from the same records on the phone, with the same pixel mascot.</p><ul class="beyond-list"><li><strong data-i18n="w1t">Today widget</strong><span data-i18n="w1b">Today’s brew, your perfect streak and the week’s focus, with a bean mascot that cheers, waits or sleeps depending on your day.</span></li><li><strong data-i18n="w2t">Streak widgets</strong><span data-i18n="w2b">Your perfect-day streak with the last seven days, or up to eight recipes, each with its color and streak.</span></li><li><strong data-i18n="w3t">Lock Screen</strong><span data-i18n="w3b">A 24-hour strip where every hour you focused gets a tiny mug, plus a round version for the corner.</span></li><li><strong data-i18n="w4t">Live Activity</strong><span data-i18n="w4b">A running brew counts down on the Lock Screen and in the Dynamic Island. Pausing freezes it; finishing shows Ready.</span></li></ul><p class="beyond-note" data-i18n="byNote">Built with expo-widgets: layouts written in TypeScript, rendered as SwiftUI. Timelines are prepared ahead, so widgets reset at midnight even if the app isn’t opened.</p></div><div class="beyond-imgs"><div class="phone"><img src="assets/db-widgets.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altDb11" alt="Home Screen with three Daily Brew widgets: recipe streaks, a 4-day perfect streak and today’s 2 of 4 with the bean mascot"></div><div class="phone"><img src="assets/db-lock.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altDb12" alt="Lock Screen with a running Daily Brew focus session: 23:43 left"></div></div></div>
-<div class="cta db"><div class="cta-t"><span class="cta-h" data-i18n="dbCtaTitle">Get it on the App Store</span><span class="cta-b" data-i18n="dbCtaBody">Daily Brew: Habit &amp; Focus is free on the App Store.</span></div><div class="cta-btns"><a class="btn-brown" href="https://apps.apple.com/app/daily-brew/id6825272465"><span data-i18n="lnkAppStore">App Store</span> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div></div>
-</div></section>
-
-<section id="color-gates" class="sec" aria-labelledby="cg-title"><div class="wrap sec-in">
-<div class="sec-head"><div class="sec-main">
-<div class="tag"><img src="assets/cg-icon.webp" width="52" height="52" data-i18n-alt="cgIconAlt" alt="Color Gates app icon"><span class="kicker purple">03 · Color Gates Puzzle</span></div>
-<h2 class="h-sec" data-i18n="cgTitle" id="cg-title">Mix two colors, then slide the block out.</h2><p class="lead" data-i18n="cgLead">A free, timed color-mixing puzzle. Drag two drop pieces next to each other and they merge into a new color; every block leaves the board only through the gate of its own color, before the clock runs out. Keys, ropes and rails make later levels harder.</p></div>
-<div class="facts purple"><div class="fact"><span class="fl" data-i18n="lRole">Role</span><span class="fv" data-i18n="cgRole">Game design, UI and development</span></div><div class="fact"><span class="fl" data-i18n="lStack">Stack</span><span class="fv" data-i18n="cgStack">Next.js, Capacitor 8, Phaser 3 (playable ad)</span></div><div class="fact"><span class="fl" data-i18n="lStarted">Started</span><span class="fv" data-i18n="cgStarted">July 2026</span></div><div class="fact"><span class="fl" data-i18n="lRevenue">Revenue</span><span class="fv" data-i18n="cgRevenue">AdMob rewarded ads only, started by the player</span></div></div>
-</div>
-<div class="chips"><div class="chip"><span class="chip-a" data-i18n="c1a">10,000</span><span class="chip-b" data-i18n="c1b">levels</span></div><div class="chip"><span class="chip-a" data-i18n="c2a">3 mixes</span><span class="chip-b" data-i18n="c2b">purple, orange and green are made on the board</span></div><div class="chip"><span class="chip-a" data-i18n="c3a">4 languages</span><span class="chip-b" data-i18n="c3b">Turkish, English, German, French</span></div><div class="chip"><span class="chip-a" data-i18n="c4a">Offline</span><span class="chip-b" data-i18n="c4b">no login, progress stays on the device</span></div></div>
-<div class="block"><h3 class="h-block" data-i18n="loopTitle">The core loop</h3><div class="shots tinted">
-<figure class="shot"><div class="phone cg"><img src="assets/cg-home.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altCg1" alt="Home screen with the Level 60 button and six side activities around it"></div><figcaption><span class="st" data-i18n="s1t">Home</span><span class="sb" data-i18n="s1b">One big button to the next level, with daily activities and side games around it.</span></figcaption></figure><figure class="shot"><div class="phone cg"><img src="assets/cg-mix.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altCg3" alt="Tutorial level with a red and a blue drop piece under a purple gate"></div><figcaption><span class="st" data-i18n="s2t">Color mixing</span><span class="sb" data-i18n="s2b">Drag red next to blue and they become one purple block. The first levels teach this.</span></figcaption></figure><figure class="shot"><div class="phone cg"><img src="assets/cg-board.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altCg2" alt="Level 40 board with a 1:01 timer, drop pieces, keys and colored gates"></div><figcaption><span class="st" data-i18n="s3t">Later levels</span><span class="sb" data-i18n="s3b">Shaped pieces, keys, locks and rails turn the same rule into real puzzles.</span></figcaption></figure><figure class="shot"><div class="phone cg"><img src="assets/cg-boosters.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altCg4" alt="Mixer booster selected, with a hint to tap a drop piece"></div><figcaption><span class="st" data-i18n="s4t">Boosters</span><span class="sb" data-i18n="s4b">Mixer, paintbrush, sponge and hourglass help when a level gets stuck.</span></figcaption></figure>
 </div></div>
-<div class="block"><h3 class="h-block" data-i18n="metaTitle">Reasons to come back tomorrow</h3><div class="shots">
-<figure class="shot"><div class="phone cg"><img src="assets/cg-album.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altCg5" alt="Scene album with mosaic pictures such as Balloon Fair, Lakeside and Lighthouse"></div><figcaption><span class="st" data-i18n="m1t">Scene album</span><span class="sb" data-i18n="m1b">Every cleared level adds a mosaic piece until the picture is complete.</span></figcaption></figure><figure class="shot"><div class="phone cg"><img src="assets/cg-daily.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altCg6" alt="Daily tasks notebook with five small goals"></div><figcaption><span class="st" data-i18n="m2t">Daily tasks</span><span class="sb" data-i18n="m2b">Five small goals a day, with a countdown to the next set.</span></figcaption></figure><figure class="shot"><div class="phone cg"><img src="assets/cg-island.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altCg7" alt="Treasure Island map with a chest at the end of a dotted path"></div><figcaption><span class="st" data-i18n="m3t">Treasure Island</span><span class="sb" data-i18n="m3b">Each level earns a star and moves you toward the next chest on the map.</span></figcaption></figure><figure class="shot"><div class="phone cg"><img src="assets/cg-paint.webp" width="660" height="1434" loading="lazy" decoding="async" data-i18n-alt="altCg8" alt="Paint Sorting side game with tubes of colored layers"></div><figcaption><span class="st" data-i18n="m4t">Side games</span><span class="sb" data-i18n="m4b">Paint sorting, a daily wheel and a shell game open one by one as you progress.</span></figcaption></figure>
-</div></div>
-<div class="block"><h3 class="h-block" data-i18n="hoodTitle">Under the hood</h3><div class="hoods">
-<article class="hood"><span class="hood-k">TypeScript</span><h4 data-i18n="u1t">Levels are generated, then proven solvable</h4><p data-i18n="u1b">After three hand-made tutorial levels, nothing is stored. A seeded generator builds each level from its number and a solver checks it can be cleared; pieces are then split into color drops along reversible slides, so it stays solvable.</p></article><article class="hood"><span class="hood-k">Phaser 3 · MRAID</span><h4 data-i18n="u2t">A playable ad from the game’s own logic</h4><p data-i18n="u2b">The playable ad is built with Phaser 3 and imports the game’s own board and gate logic. It ships as one 0.8 MB HTML file with an MRAID-ready install button.</p></article><article class="hood"><span class="hood-k">Node · SQLite · Caddy</span><h4 data-i18n="u3t">My own server</h4><p data-i18n="u3b">The leaderboard runs on a Linux server I set up: Caddy for HTTPS, Node under systemd, SQLite with Drizzle, token auth, rate limiting and nightly backups.</p></article><article class="hood"><span class="hood-k">iOS · App Review</span><h4 data-i18n="u4t">Through App Review</h4><p data-i18n="u4b">The first build was rejected over an iPadOS requirement; I fixed it and resubmitted. Social features that could count as dormant were removed to meet guideline 2.5.19. The color-mixing version has been on the App Store since December 18, 2026.</p></article>
-</div></div>
-<div class="cta"><div class="cta-t"><span class="cta-h" data-i18n="ctaTitle">Try it in the browser</span><span class="cta-b" data-i18n="ctaBody">I also built an HTML5 playable-ad version of the game: one short level with the original gate rule (before color mixing), ready for ad networks.</span></div>
-<div class="cta-btns"><a class="btn-purple" href="https://apps.apple.com/app/color-gates-puzzle/id6821703067"><span data-i18n="lnkAppStore">App Store</span> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="btn-outline" href="https://colorgatespuzzle.com.tr/playable"><span data-i18n="ctaPlay">Play the playable ad</span> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="btn-outline" href="https://colorgatespuzzle.com.tr">colorgatespuzzle.com.tr <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div></div>
-</div></section>
-<section id="sanik-kim" class="sec" aria-labelledby="sk-title"><div class="wrap sec-in">
-<div class="sec-head"><div class="sec-main"><div class="tag"><span class="kicker sk">04 · <span translate="no">Sanık Kim?</span></span></div><h2 class="h-sec" data-i18n="skTitle" id="sk-title">A party game on one phone, live on the App Store.</h2><p class="lead" data-i18n="skLead">Sanık Kim? (Who’s Guilty? in English) is a party game for friends. They pass one phone around: a “Who among us…” question, secret votes, a 20-second defense for the top pick, then a verdict and a funny new title.</p></div><div class="facts sk"><div class="fact"><span class="fl" data-i18n="lRole">Role</span><span class="fv" data-i18n="skRole">Design, development and release, solo</span></div><div class="fact"><span class="fl" data-i18n="lStack">Stack</span><span class="fv" data-i18n="skStackV">Swift, native iOS</span></div><div class="fact"><span class="fl" data-i18n="lPlayers">Players</span><span class="fv" data-i18n="skPlayers">3–8 on one phone, no internet needed</span></div><div class="fact"><span class="fl" data-i18n="lPrivacy">Privacy</span><span class="fv" data-i18n="skPrivacy">No ads and no data collected; names and questions stay on the device</span></div></div></div>
-<div class="block"><h3 class="h-block" data-i18n="skLoop">One round</h3><div class="shots tinted sk"><figure class="shot"><div class="phone sk"><img src="assets/sk-q.webp" width="540" height="960" loading="lazy" decoding="async" data-i18n-alt="altSk1" alt="A question card: who among us says “I’ll be there in 5 minutes” while still in the shower?"></div><figcaption><span class="st" data-i18n="sk1t">The question</span><span class="sb" data-i18n="sk1b">Each round opens with a “Who among us…” question.</span></figcaption></figure><figure class="shot"><div class="phone sk"><img src="assets/sk-vote.webp" width="540" height="960" loading="lazy" decoding="async" data-i18n-alt="altSk2" alt="Secret vote screen with six players: Ali, Ayşe, Mert, Zeynep, Can and Elif"></div><figcaption><span class="st" data-i18n="sk2t">Secret votes</span><span class="sb" data-i18n="sk2b">Everyone votes in turn on the same phone.</span></figcaption></figure><figure class="shot"><div class="phone sk"><img src="assets/sk-defense.webp" width="540" height="960" loading="lazy" decoding="async" data-i18n-alt="altSk3" alt="Defense screen: Zeynep has 20 seconds to defend herself"></div><figcaption><span class="st" data-i18n="sk3t">The defense</span><span class="sb" data-i18n="sk3b">The top pick gets 20 seconds to talk their way out.</span></figcaption></figure><figure class="shot"><div class="phone sk"><img src="assets/sk-guilty.webp" width="540" height="960" loading="lazy" decoding="async" data-i18n-alt="altSk4" alt="Verdict screen: Zeynep is guilty, with the new title Minister of Lateness"></div><figcaption><span class="st" data-i18n="sk4t">The verdict</span><span class="sb" data-i18n="sk4b">Guilty or acquitted, plus a funny new title.</span></figcaption></figure></div><p class="sk-note" data-i18n="skPacks">Classic, Office and Family packs, plus a pack players write themselves, in Turkish and English. Frames from the game’s own promo videos.</p></div>
-<div class="cta sk"><div class="cta-t"><span class="cta-h" data-i18n="skCtaTitle">Play it with your friends</span><span class="cta-b" data-i18n="skCtaBody">Sanık Kim? is free on the App Store.</span></div><div class="cta-btns"><a class="btn-sk" href="https://apps.apple.com/app/san%C4%B1k-kim/id6846457951"><span data-i18n="lnkAppStore">App Store</span> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div></div>
-</div></section>
 
-<section id="work" class="sec" aria-labelledby="work-title"><div class="wrap sec-in work">
-<div class="work-head"><span class="kicker brown">05 · <span data-i18n="workKicker">Other work</span></span><h2 class="h-sec2" data-i18n="workTitle" id="work-title">Thesis, internships and projects.</h2><p class="lead" data-i18n="workLead">Before Color Gates I worked on web, backend and AI projects: a TÜBİTAK-supported thesis, two internships and the projects below, all with public code.</p></div>
-<div class="block"><h3 class="h-block2" data-i18n="featTitle">Graduation project</h3><article class="da"><div class="da-t"><span class="da-k" data-i18n="daKicker">B.Sc. thesis · TÜBİTAK 2209-A</span><h4 class="da-h"><span translate="no">DisasterAI</span>: <span data-i18n="daTitle">disaster risk, explained in plain language</span></h4><p class="da-p" data-i18n="daBody">A resident picks a point on the map and describes their building. A GIS engine scores earthquake, landslide and flood risk with literature-based weights, shows which factors drove the score and routes them on foot to the nearest assembly area. The assistant that answers follow-up questions is a Turkish Llama 8B I fine-tuned with QLoRA, so it runs offline.</p><div class="da-stats"><div class="da-st"><span class="da-n" data-i18n="daS1a">97.5%</span><span class="da-l" data-i18n="daS1b">of test answers invent no numbers</span></div><div class="da-st"><span class="da-n" translate="no" data-i18n="daS2a">Llama 8B</span><span class="da-l" data-i18n="daS2b">fine-tuned with QLoRA, runs offline</span></div><div class="da-st"><span class="da-n" data-i18n="daS3a">3 hazards</span><span class="da-l" data-i18n="daS3b">earthquake, landslide and flood</span></div></div><span class="da-tech" translate="no">Python · FastAPI · GeoPandas · React · Leaflet · QLoRA · Ollama</span><div><a class="btn-dark" href="https://github.com/aysecetin/DisasterAI"><span data-i18n="daCode">See the code</span> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div></div><figure class="da-img"><img src="assets/disasterai.jpg" width="1400" height="875" loading="lazy" decoding="async" alt="DisasterAI analysis screen: earthquake risk layer over Seferihisar, a total risk score of 3.24 out of 5 and the factor breakdown" data-i18n-alt="daAlt"></figure></article></div>
-<div class="block"><h3 class="h-block2" data-i18n="expTitle">Experience</h3><div class="cards two"><article class="card"><span class="card-m" data-i18n="e1m">July – August 2026 · Denizli</span><h4 data-i18n="e1t">Software Intern, Pro Yıldız Yazılım</h4><p data-i18n="e1b">Built SürüTakip with scope and priorities set together with my supervisor. Also delivered client work: a Django corporate site run from an admin panel, an e-commerce site with cart and orders, and a marketplace prototype for auto-parts sellers.</p></article><article class="card"><span class="card-m" data-i18n="e2m">August – September 2025</span><h4 data-i18n="e2t">AI Intern, LLM team, NewMind AI</h4><p data-i18n="e2b">Helped benchmark dense, BM25 and hybrid retrieval for RAG search quality. Built a FastAPI tool that runs benchmark and load tests from a UI, and set up Prometheus and Grafana dashboards to find bottlenecks.</p></article></div></div>
-<div class="block"><h3 class="h-block2" data-i18n="projTitle">Projects with public code</h3><div class="cards three"><article class="card"><h4 data-i18n="q1t">Sanayi Cep — auto-parts marketplace</h4><p data-i18n="q1b">Marketplace and shop-management prototype from my Pro Yıldız internship. Every purchase is its own stock batch and sales are costed FIFO, so a shop sees its real margin.</p><span class="card-s" translate="no">React · TypeScript · Node.js</span><div class="card-links"><a href="https://otoparca-bul.vercel.app" data-i18n="lnkLive">Live demo</a><a href="https://github.com/aysecetin/sanayi-cep" data-i18n="lnkCode">Code</a></div></article><article class="card"><h4 data-i18n="q2t">Pro Yıldız — security systems store</h4><p data-i18n="q2b">Client e-commerce site: cart, bank-transfer checkout with order codes, order tracking and an admin panel. Plain JavaScript, no framework.</p><span class="card-s" translate="no">JavaScript · HTML · CSS</span><div class="card-links"><a href="https://pro-yildiz-guvenlik-site.vercel.app" data-i18n="lnkLive">Live demo</a><a href="https://github.com/aysecetin/pro-yildiz-guvenlik-site" data-i18n="lnkCode">Code</a></div></article><article class="card"><h4 data-i18n="q3t">Argument mining — NLP pipeline</h4><p data-i18n="q3b">From my NewMind AI internship: matches opinions to topics with sentence embeddings, labels them Claim, Evidence, Counterclaim or Rebuttal zero-shot and summarises each topic with Flan-T5. Run on 27,099 texts.</p><span class="card-s" translate="no">Python · Transformers · Gradio</span><div class="card-links"><a href="https://github.com/aysecetin/newmind-argument-mining" data-i18n="lnkCode">Code</a></div></article><article class="card"><h4 data-i18n="q4t">CRM database — PostgreSQL</h4><p data-i18n="q4b">Course project: a 13-table CRM schema with the business rules in PL/pgSQL: stored procedures, triggers that keep stock in sync and a campaign-response view.</p><span class="card-s" translate="no">PostgreSQL · PL/pgSQL</span><div class="card-links"><a href="https://github.com/aysecetin/crm-postgresql" data-i18n="lnkCode">Code</a></div></article><article class="card"><h4 data-i18n="q5t">HPC guide — Singularity / Apptainer</h4><p data-i18n="q5b">A tested guide to building ML environments on a cluster without sudo: writable sandboxes with fakeroot, bind mounts and read-only .sif images.</p><span class="card-s" translate="no">Apptainer · HPC · Slurm</span><div class="card-links"><a href="https://github.com/aysecetin/hpc-singularity-guide" data-i18n="lnkGuide">Read the guide</a></div></article></div></div>
-</div></section>
+<section class="sect" id="work"><div class="wrap">
+<h2 data-i18n="wH">What I’ve shipped</h2>
+<ul class="cards">
+<li class="card" id="tickstream"><div>
+<h3><svg class="ico" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#0E1614"/><path d="M8 32l9-10 6 5.500 8-12.500 9 9" stroke="#7FD9B4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span translate="no">Tickstream</span></h3>
+<p data-i18n="tsCard">A live crypto market screen. I measured the first version at about 9 FPS under heavy load and rebuilt it until it held 60.</p>
+<p class="m" translate="no">Next.js, React, TypeScript, Zustand</p>
+<div class="acts"><a class="link" href="https://tickstream-azure.vercel.app/" aria-label="Tickstream, Live demo" data-i18n-aria="tsAria" data-i18n="live">Live demo</a><button class="link" type="button" data-open="d-ts" aria-haspopup="dialog" data-i18n="more">Details</button></div>
+</div><img class="shot" src="assets/ts-book.webp" width="728" height="1634" alt="" decoding="async"></li>
+<li class="card" id="daily-brew"><div>
+<h3><img class="ico" src="assets/db-icon.webp" width="144" height="144" alt=""><span translate="no">Daily Brew</span></h3>
+<p data-i18n="dbCard">A habit and focus app themed around pour-over coffee, with widgets and a Lock Screen timer. Works offline, no account.</p>
+<p class="m" translate="no">React Native, Expo, TypeScript, SQLite</p>
+<div class="acts"><a class="link" href="https://apps.apple.com/app/daily-brew/id6825272465" aria-label="Daily Brew, App Store" data-i18n-aria="dbAria" data-i18n="store">App Store</a><button class="link" type="button" data-open="d-db" aria-haspopup="dialog" data-i18n="more">Details</button></div>
+</div><img class="shot" src="assets/db-home.webp" width="660" height="1434" alt="" decoding="async"></li>
+<li class="card" id="color-gates"><div>
+<h3><img class="ico" src="assets/cg-icon.webp" width="144" height="144" alt=""><span translate="no">Color Gates</span></h3>
+<p data-i18n="cgCard">A color-mixing puzzle with 10,000 levels, each one checked by a solver before the player sees it.</p>
+<p class="m" translate="no">Next.js, TypeScript, Capacitor</p>
+<div class="acts"><a class="link" href="https://apps.apple.com/app/color-gates-puzzle/id6821703067" aria-label="Color Gates, App Store" data-i18n-aria="cgAria" data-i18n="store">App Store</a><button class="link" type="button" data-open="d-cg" aria-haspopup="dialog" data-i18n="more">Details</button></div>
+</div><img class="shot" src="assets/cg-board.webp" width="660" height="1434" alt="" decoding="async"></li>
+<li class="card" id="sanik-kim"><div>
+<h3><img class="ico" src="assets/sk-icon.webp" width="144" height="144" alt=""><span translate="no">Sanık Kim?</span></h3>
+<p data-i18n="skCard">A party game for 3–8 friends on one phone: vote in secret, hear the defense, give the verdict. No ads, no data collected.</p>
+<p class="m" translate="no">Swift, SwiftUI</p>
+<div class="acts"><a class="link" href="https://apps.apple.com/app/san%C4%B1k-kim/id6846457951" aria-label="Sanık Kim?, App Store" data-i18n-aria="skAria" data-i18n="store">App Store</a><button class="link" type="button" data-open="d-sk" aria-haspopup="dialog" data-i18n="more">Details</button></div>
+</div><img class="shot" src="assets/sk-vote.webp" width="540" height="960" alt="" decoding="async"></li>
+</ul></div></section>
+
+<section class="sect exp" id="experience"><div class="wrap">
+<h2 data-i18n="exH">Experience and education</h2>
+<ul class="two">
+<li><h3 data-i18n="ex1">Software Intern, Pro Yıldız Yazılım</h3><p class="m" data-i18n="ex1m">July to August 2026, Denizli</p><p data-i18n="ex1b">Built SürüTakip, a herd-management platform, and delivered a corporate site, an online store and a marketplace prototype.</p></li>
+<li><h3 data-i18n="ex2">AI Intern, NewMind AI</h3><p class="m" data-i18n="ex2m">August to September 2025</p><p data-i18n="ex2b">Helped benchmark search methods on the LLM team, and built a testing tool with FastAPI and monitoring dashboards with Grafana.</p></li>
+<li><h3 data-i18n="ex3">B.Sc. in Management Information Systems</h3><p class="m" data-i18n="ex3m">Pamukkale University, graduated June 2026</p></li>
+</ul></div></section>
+
+<section class="sect exp" id="more"><div class="wrap">
+<h2 data-i18n="prH">Other projects</h2>
+<ul class="two">
+<li><h3 data-i18n="p0">DisasterAI, my graduation project</h3><p data-i18n="p0b">Scores earthquake, landslide and flood risk for a building and explains why, with a Turkish language model I fine-tuned to run offline. Supported by TÜBİTAK 2209-A.</p><p class="m" translate="no">Python, FastAPI, React, QLoRA</p><div class="acts"><a class="link" href="https://github.com/aysecetin/DisasterAI" data-i18n="code">Code</a></div></li>
+<li><h3 data-i18n="p1">Sanayi Cep</h3><p data-i18n="p1b">A marketplace and stock-management prototype for auto-parts shops, from my Pro Yıldız internship.</p><p class="m" translate="no">React, TypeScript, Node.js</p><div class="acts"><a class="link" href="https://otoparca-bul.vercel.app" data-i18n="live">Live demo</a><a class="link" href="https://github.com/aysecetin/sanayi-cep" data-i18n="code">Code</a></div></li>
+<li><h3 data-i18n="p2">Pro Yıldız security store</h3><p data-i18n="p2b">A client e-commerce site with a cart, order tracking and an admin panel.</p><p class="m" translate="no">JavaScript, HTML, CSS</p><div class="acts"><a class="link" href="https://pro-yildiz-guvenlik-site.vercel.app" data-i18n="live">Live demo</a><a class="link" href="https://github.com/aysecetin/pro-yildiz-guvenlik-site" data-i18n="code">Code</a></div></li>
+<li><h3 data-i18n="p3">Argument mining</h3><p data-i18n="p3b">Groups 27,099 opinions by topic, labels their arguments and summarizes them. From my NewMind AI internship.</p><p class="m" translate="no">Python, Transformers</p><div class="acts"><a class="link" href="https://github.com/aysecetin/argument-mining" data-i18n="code">Code</a></div></li>
+<li><h3 data-i18n="p4">CRM database</h3><p data-i18n="p4b">13 tables with stored procedures and triggers that keep stock in sync. Course project.</p><p class="m" translate="no">PostgreSQL, PL/pgSQL</p><div class="acts"><a class="link" href="https://github.com/aysecetin/crm-postgresql" data-i18n="code">Code</a></div></li>
+<li><h3 data-i18n="p5">ML environments on HPC</h3><p data-i18n="p5b">A tested guide to setting up ML environments on a shared cluster without sudo.</p><p class="m" translate="no">Apptainer, Slurm</p><div class="acts"><a class="link" href="https://github.com/aysecetin/hpc-singularity-guide" data-i18n="guide">Read the guide</a></div></li>
+</ul></div></section>
 </main>
 
-<footer id="contact" class="foot"><div class="wrap foot-in">
-<div class="foot-top"><h2 class="foot-h" data-i18n="footTitle">Looking for a frontend or React Native developer? Let’s talk.</h2>
-<a class="btn-light" href="mailto:aysecetiw@icloud.com">aysecetiw@icloud.com <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<div class="foot-links"><a class="btn-line" data-i18n="footCv" data-i18n-href="cvHref" href="Ayse_Cetin_CV.pdf">Download CV (PDF)</a><a class="btn-line" href="https://www.linkedin.com/in/ayseecetin/">LinkedIn</a><a class="btn-line" href="https://github.com/aysecetin">GitHub</a></div>
-</div>
-<div class="foot-bot"><span>© 2026 Ayşe Çetin</span><span data-i18n="footLoc">Antalya · Open to remote work</span></div>
+<footer class="foot" id="contact"><div class="wrap foot-in">
+<div><h2 data-i18n="fH">Let’s talk</h2><p data-i18n="fB">I’m in Antalya, Türkiye and open to remote work.</p></div>
+<div class="acts"><a class="btn" href="mailto:aysecetiw@icloud.com" translate="no">aysecetiw@icloud.com</a><a class="link" href="Ayse_Cetin_CV.pdf" data-tr-href="Ayse_Cetin_CV_TR.pdf" data-i18n="cv">Download my CV (PDF)</a><a class="link" href="https://www.linkedin.com/in/ayseecetin/" translate="no">LinkedIn</a><a class="link" href="https://github.com/aysecetin" translate="no">GitHub</a></div>
 </div></footer>
 
-<script>(function(){var D={en:{"skCtaBody": "Sanık Kim? is free on the App Store.", "skCtaTitle": "Play it with your friends", "skPacks": "Classic, Office and Family packs, plus a pack players write themselves, in Turkish and English. Frames from the game’s own promo videos.", "sk4b": "Guilty or acquitted, plus a funny new title.", "sk4t": "The verdict", "altSk4": "Verdict screen: Zeynep is guilty, with the new title Minister of Lateness", "sk3b": "The top pick gets 20 seconds to talk their way out.", "sk3t": "The defense", "altSk3": "Defense screen: Zeynep has 20 seconds to defend herself", "sk2b": "Everyone votes in turn on the same phone.", "sk2t": "Secret votes", "altSk2": "Secret vote screen with six players: Ali, Ayşe, Mert, Zeynep, Can and Elif", "sk1b": "Each round opens with a “Who among us…” question.", "sk1t": "The question", "altSk1": "A question card: who among us says “I’ll be there in 5 minutes” while still in the shower?", "skLoop": "One round", "skPrivacy": "No ads and no data collected; names and questions stay on the device", "lPrivacy": "Privacy", "skPlayers": "3–8 on one phone, no internet needed", "lPlayers": "Players", "skStackV": "Swift, native iOS", "skRole": "Design, development and release, solo", "skLead": "Sanık Kim? (Who’s Guilty? in English) is a party game for friends. They pass one phone around: a “Who among us…” question, secret votes, a 20-second defense for the top pick, then a verdict and a funny new title.", "skTitle": "A party game on one phone, live on the App Store.", "skIconAlt": "Sanık Kim? icon", "dbCtaBody": "Daily Brew: Habit & Focus is free on the App Store.", "dbCtaTitle": "Get it on the App Store", "lnkAppStore": "App Store", "tsBv4": "997–1,000", "tsBv3": "0.5", "tsBv1": "8.5–10", "tsTitle": "A live market screen that keeps up with the firehose.", "tsAlt": "Tickstream dashboard with live Coinbase prices, the performance panel and a BTC chart", "navRole": "Frontend & mobile developer", "heroBadge": "Open to junior frontend and React Native roles", "heroCtaWork": "See the work", "heroStackLabel": "What I build with", "heroCardsLabel": "Selected work", "title": "Ayşe Çetin — Frontend & mobile developer", "metaDesc": "Portfolio of Ayşe Çetin: Tickstream, Daily Brew, Color Gates Puzzle, Sanık Kim?, internships and earlier projects.", "langLabel": "Language", "navWork": "Other work", "navContact": "Get in touch", "heroKicker": "Frontend & mobile developer · Antalya, Türkiye", "heroTitle": "I design and build web, mobile and game products, from first sketch to release.", "heroLead": "Three of them are below: Tickstream, a live crypto market screen I measured and rebuilt until it held 60 FPS; Daily Brew, a habits-and-focus app with a pixel café and home-screen widgets; and Color Gates, a timed color-mixing puzzle with 10,000 levels. After them comes Sanık Kim?, a party game for one phone. Daily Brew, Color Gates and Sanık Kim? are all on the App Store. For each one I made the product decisions, the interface and the code. Further down: two internships and other projects.", "dbCardSub": "Habits, focus & widgets · Expo, React Native", "cgCardSub": "Puzzle game · Next.js, Capacitor", "dbIconAlt": "Daily Brew app icon", "dbTitle": "Habits, focus and a little café.", "dbLead": "Daily Brew began as a habit tracker and grew into a daily ritual. Habits are recipes that fill a glass carafe, focus sessions put cups on the counter of your own pixel café, and widgets, the Lock Screen and the Dynamic Island keep the day in view without opening the app.", "lRole": "Role", "dbRole": "Product, UI and development", "lStack": "Stack", "lPlatform": "Platform", "dbPlatform": "iOS (on the App Store) and Android, offline-first; widgets and Live Activities on iOS", "lLangs": "Languages", "dbLangs": "Turkish, English, German", "altDb1": "Daily Brew home screen: the pixel carafe is half full, 2 of 4 recipes brewed, with this week’s café cups below", "altDb3": "Focus timer for Writing a report: 6:11 left, pour 3 of 3, a cup and saucer in the middle", "altDb2": "Your Café screen in dark theme", "dbPanelCap": "Home, the focus timer and the café in dark theme.", "altDb4": "Today’s recipes: Reading, Morning walk, Coding practice, Drink water 6 of 8 glasses, with Call family resting today", "f1t": "Every habit is a recipe", "f1b": "A recipe has a name, a goal and either set days or a weekly count, like three times a week; one-tap habits, counters and timed brews share the same list. Each keeps its own streak: rest days don’t break it, and once a month a “wet filter” pass forgives a missed day.", "altDb5": "Tasting Report: 8 h 28 min of focus this week, per-day bars, time per focus and a year of brews", "f2t": "Where the time went", "f2b": "The Tasting Report shows the week’s focus by day and by session, the longest brew and any spilled ones, and a whole year of brews on one grid.", "altDb6": "Taste today: body, acidity and balance ratings with a short note", "f3t": "A tasting note for the day", "f3b": "A short evening check-in borrowed from coffee cupping: body, acidity and balance, plus a line of notes.", "altDb7": "Share card showing a 331-day Daily Brew streak", "f4t": "Made to be shared", "f4b": "A story-ready card with your streak, copied in one tap and pasted straight into an Instagram story.", "altDb8": "Day complete: the carafe is full at 100% with a Perfect Brew badge", "altDb9": "Your Café screen: a pixel coffee shop named Corner Café, its counter lined with this week’s cups", "altDb10": "Focus sheet: pick an origin, a cup, a drink and a length on a 5-minute ruler", "cafeKicker": "New · The café", "f6t": "Focus fills your own café", "f6b": "Start a focus session and a cup fills on the timer. When it ends, the cup lands on the counter of a small pixel café that carries the name you write on its sign.", "k1t": "Longer focus, richer cup", "k1b": "Full at 10 minutes, foamy at 25, served with a treat at 50. Every full hour is a cup of its own, and stopping before halfway spills it.", "k2t": "Your cup, your drink", "k2b": "Mugs, tea glasses, cup and saucer; filter, Turkish coffee, Turkish tea, matcha, and salep in winter. New ones unlock as you focus.", "k3t": "A year on one wall", "k3b": "Day, week, month and year views. In the year view each month is a shelf that fills with cups.", "byKicker": "Beyond the app", "byTitle": "Your day, without opening the app.", "byLead": "Daily Brew also lives on the Home Screen, the Lock Screen and in the Dynamic Island. Everything is drawn from the same records on the phone, with the same pixel mascot.", "w1t": "Today widget", "w1b": "Today’s brew, your perfect streak and the week’s focus, with a bean mascot that cheers, waits or sleeps depending on your day.", "w2t": "Streak widgets", "w2b": "Your perfect-day streak with the last seven days, or up to eight recipes, each with its color and streak.", "w3t": "Lock Screen", "w3b": "A 24-hour strip where every hour you focused gets a tiny mug, plus a round version for the corner.", "w4t": "Live Activity", "w4b": "A running brew counts down on the Lock Screen and in the Dynamic Island. Pausing freezes it; finishing shows Ready.", "byNote": "Built with expo-widgets: layouts written in TypeScript, rendered as SwiftUI. Timelines are prepared ahead, so widgets reset at midnight even if the app isn’t opened.", "altDb11": "Home Screen with three Daily Brew widgets: recipe streaks, a 4-day perfect streak and today’s 2 of 4 with the bean mascot", "altDb12": "Lock Screen with a running Daily Brew focus session: 23:43 left", "f5t": "A finished day", "f5b": "When every recipe is brewed the carafe fills to 100%, steam rises from the cup and the day is marked a perfect brew. From there you can edit the tasting note or share your streak.", "decKicker": "Product decisions", "d1t": "Ads stay out of the ritual", "d1b": "The app is free with AdMob banners, but only on the Report and Settings screens. The home screen and the timer never show an ad, and there are no full-screen ads.", "d2t": "No account needed", "d2b": "Everything works offline and records stay on the phone, with a JSON export whenever you want it. The timer keeps running in the background and a notification arrives when time is up.", "cgIconAlt": "Color Gates app icon", "cgTitle": "Mix two colors, then slide the block out.", "cgLead": "A free, timed color-mixing puzzle. Drag two drop pieces next to each other and they merge into a new color; every block leaves the board only through the gate of its own color, before the clock runs out. Keys, ropes and rails make later levels harder.", "cgRole": "Game design, UI and development", "cgStack": "Next.js, Capacitor 8, Phaser 3 (playable ad)", "lStarted": "Started", "cgStarted": "July 2026", "lRevenue": "Revenue", "cgRevenue": "AdMob rewarded ads only, started by the player", "c1a": "10,000", "c1b": "levels", "c2a": "3 mixes", "c2b": "purple, orange and green are made on the board", "c3a": "4 languages", "c3b": "Turkish, English, German, French", "c4a": "Offline", "c4b": "no login, progress stays on the device", "loopTitle": "The core loop", "altCg1": "Home screen with the Level 60 button and six side activities around it", "s1t": "Home", "s1b": "One big button to the next level, with daily activities and side games around it.", "altCg2": "Level 40 board with a 1:01 timer, drop pieces, keys and colored gates", "s2t": "Color mixing", "s2b": "Drag red next to blue and they become one purple block. The first levels teach this.", "altCg3": "Tutorial level with a red and a blue drop piece under a purple gate", "s3t": "Later levels", "s3b": "Shaped pieces, keys, locks and rails turn the same rule into real puzzles.", "altCg4": "Mixer booster selected, with a hint to tap a drop piece", "s4t": "Boosters", "s4b": "Mixer, paintbrush, sponge and hourglass help when a level gets stuck.", "metaTitle": "Reasons to come back tomorrow", "altCg5": "Scene album with mosaic pictures such as Balloon Fair, Lakeside and Lighthouse", "m1t": "Scene album", "m1b": "Every cleared level adds a mosaic piece until the picture is complete.", "altCg6": "Daily tasks notebook with five small goals", "m2t": "Daily tasks", "m2b": "Five small goals a day, with a countdown to the next set.", "altCg7": "Treasure Island map with a chest at the end of a dotted path", "m3t": "Treasure Island", "m3b": "Each level earns a star and moves you toward the next chest on the map.", "altCg8": "Paint Sorting side game with tubes of colored layers", "m4t": "Side games", "m4b": "Paint sorting, a daily wheel and a shell game open one by one as you progress.", "hoodTitle": "Under the hood", "u1t": "Levels are generated, then proven solvable", "u1b": "After three hand-made tutorial levels, nothing is stored. A seeded generator builds each level from its number and a solver checks it can be cleared; pieces are then split into color drops along reversible slides, so it stays solvable.", "u2t": "A playable ad from the game’s own logic", "u2b": "The playable ad is built with Phaser 3 and imports the game’s own board and gate logic. It ships as one 0.8 MB HTML file with an MRAID-ready install button.", "u3t": "My own server", "u3b": "The leaderboard runs on a Linux server I set up: Caddy for HTTPS, Node under systemd, SQLite with Drizzle, token auth, rate limiting and nightly backups.", "u4t": "Through App Review", "u4b": "The first build was rejected over an iPadOS requirement; I fixed it and resubmitted. Social features that could count as dormant were removed to meet guideline 2.5.19. The color-mixing version has been on the App Store since December 18, 2026.", "ctaTitle": "Try it in the browser", "ctaBody": "I also built an HTML5 playable-ad version of the game: one short level with the original gate rule (before color mixing), ready for ad networks.", "ctaPlay": "Play the playable ad", "workKicker": "Other work", "workTitle": "Thesis, internships and projects.", "workLead": "Before Color Gates I worked on web, backend and AI projects: a TÜBİTAK-supported thesis, two internships and the projects below, all with public code.", "expTitle": "Experience", "e1m": "July – August 2026 · Denizli", "e1t": "Software Intern, Pro Yıldız Yazılım", "e1b": "Built SürüTakip with scope and priorities set together with my supervisor. Also delivered client work: a Django corporate site run from an admin panel, an e-commerce site with cart and orders, and a marketplace prototype for auto-parts sellers.", "e2m": "August – September 2025", "e2t": "AI Intern, LLM team, NewMind AI", "e2b": "Helped benchmark dense, BM25 and hybrid retrieval for RAG search quality. Built a FastAPI tool that runs benchmark and load tests from a UI, and set up Prometheus and Grafana dashboards to find bottlenecks.", "projTitle": "Projects with public code", "footTitle": "Looking for a frontend or React Native developer? Let’s talk.", "footCv": "Download CV (PDF)", "cvHref": "Ayse_Cetin_CV.pdf", "footLoc": "Antalya · Open to remote work", "lnkCode": "Code", "featTitle": "Graduation project", "daKicker": "B.Sc. thesis · TÜBİTAK 2209-A", "daTitle": "disaster risk, explained in plain language", "daBody": "A resident picks a point on the map and describes their building. A GIS engine scores earthquake, landslide and flood risk with literature-based weights, shows which factors drove the score and routes them on foot to the nearest assembly area. The assistant that answers follow-up questions is a Turkish Llama 8B I fine-tuned with QLoRA, so it runs offline.", "daS1a": "97.5%", "daS1b": "of test answers invent no numbers", "daS2a": "Llama 8B", "daS2b": "fine-tuned with QLoRA, runs offline", "daS3a": "3 hazards", "daS3b": "earthquake, landslide and flood", "daCode": "See the code", "daAlt": "DisasterAI analysis screen: earthquake risk layer over Seferihisar, a total risk score of 3.24 out of 5 and the factor breakdown", "q1t": "Sanayi Cep — auto-parts marketplace", "q1b": "Marketplace and shop-management prototype from my Pro Yıldız internship. Every purchase is its own stock batch and sales are costed FIFO, so a shop sees its real margin.", "q2t": "Pro Yıldız — security systems store", "q2b": "Client e-commerce site: cart, bank-transfer checkout with order codes, order tracking and an admin panel. Plain JavaScript, no framework.", "q3t": "Argument mining — NLP pipeline", "q3b": "From my NewMind AI internship: matches opinions to topics with sentence embeddings, labels them Claim, Evidence, Counterclaim or Rebuttal zero-shot and summarises each topic with Flan-T5. Run on 27,099 texts.", "q4t": "CRM database — PostgreSQL", "q4b": "Course project: a 13-table CRM schema with the business rules in PL/pgSQL: stored procedures, triggers that keep stock in sync and a campaign-response view.", "q5t": "HPC guide — Singularity / Apptainer", "q5b": "A tested guide to building ML environments on a cluster without sudo: writable sandboxes with fakeroot, bind mounts and read-only .sif images.", "lnkLive": "Live demo", "lnkGuide": "Read the guide", "tsCardSub": "Live market dashboard · Next.js, React", "tsLead": "Tickstream streams 20 crypto pairs from Coinbase with a live order book, a price chart, price alerts and play-money trading. I built a naive version first, measured it at 8.5–10 FPS on a slowed-down CPU, then rebuilt the render path until it held 60 FPS at 1,000 updates a second.", "tsRole": "Design, frontend and performance work", "tsLData": "Data", "tsData": "Coinbase public WebSocket and REST, no API keys", "tsLTests": "Tests", "tsTests": "201 tests in 19 files, Vitest, TypeScript strict", "tsC1b": "at 1,000 msg/s on a 6× slower CPU, was 8.5–10", "tsC2a": "19–27 ms", "tsC2b": "average latency, was 430 ms", "tsC3a": "0.5", "tsC3b": "row renders per message, was 20", "tsC4a": "34,000", "tsC4b": "order book levels for BTC, kept sorted", "tsAltBook": "ETH order book with depth bars, the spread and a 24-hour chart", "tsStageCap": "Live Coinbase data: the performance panel, the watchlist, a 24-hour chart and the order book with depth bars.", "tsDoTitle": "Built to be tested, not just shown", "tsAltSim": "Simulator at 1,000 messages a second holding 60 FPS, with a simulated-data banner", "tsF1t": "A simulator to stress it", "tsF1b": "A slider pushes 10 to 1,000 messages a second, each in its own task like a real socket, so the numbers don’t flatter the code. Simulated prices are always labeled, and the chart and book hide.", "tsAltStale": "Connection lost: prices dimmed, a paused notice and a reconnect countdown", "tsF2t": "Honest when the connection drops", "tsF2b": "Prices dim and show their age, the badge counts down to the next retry, and a Drop connection button lets you watch it recover.", "tsAltPf": "Simulated portfolio with ETH and BTC positions, average cost and unrealized P&L", "tsF3t": "Play-money trading", "tsF3b": "A market order walks the live order book to estimate the fill price and its impact, then fills a $10,000 practice account. The portfolio tracks average cost and profit at live prices.", "tsMeasTitle": "Measured before and after", "tsNaive": "Naive", "tsShipped": "Shipped", "tsM1": "Frames per second", "tsM2": "Average latency", "tsM3": "Row renders per message", "tsM4": "Messages handled per second", "tsMeasNote": "1,000 msg/s with Chrome’s 6× CPU slowdown, which approximates a low-end phone. Ranges are across separate runs; the README has the method and raw numbers.", "tsU1t": "One flush per frame", "tsU1b": "Updates collect in a map that keeps only the latest tick per coin. One animation frame hands the batch to the store, so the work follows the screen, not the message rate.", "tsU2t": "Only the changed row renders", "tsU2b": "Each row subscribes to its own coin, and unchanged rows keep their object identity. A message now costs about half a row render instead of twenty.", "tsU3k": "Binary search", "tsU3t": "A 34,000-level order book", "tsU3b": "Each side is a sorted array updated with binary search, and the panel re-renders only when the visible top ten change.", "tsU4t": "Reconnects on its own", "tsU4b": "Exponential backoff with jitter, a 10-second silence watchdog and resubscription, in a socket class that knows nothing about React or Coinbase.", "tsCtaTitle": "Open it in the browser", "tsCtaBody": "The live demo runs on real Coinbase data. Turn the simulator up to 1,000 msg/s, then press Drop connection.", "tsCode": "Code and case study"},tr:{"skCtaBody": "Sanık Kim? App Store’da ücretsiz.", "skCtaTitle": "Arkadaşlarınla oyna", "skPacks": "Klasik, Ofis ve Aile paketleri, bir de oyuncuların kendi yazdığı paket; Türkçe ve İngilizce. Görseller oyunun kendi tanıtım videolarından.", "sk4b": "Suçlu ya da beraat, bir de komik yeni bir unvan.", "sk4t": "Karar", "altSk4": "Karar ekranı: Zeynep suçlu, yeni unvanı Gecikme Bakanı", "sk3b": "En çok oy alan kendini savunmak için 20 saniye alıyor.", "sk3t": "Savunma", "altSk3": "Savunma ekranı: Zeynep’in kendini savunmak için 20 saniyesi var", "sk2b": "Herkes aynı telefonda sırayla oy veriyor.", "sk2t": "Gizli oy", "altSk2": "Altı oyunculu gizli oy ekranı: Ali, Ayşe, Mert, Zeynep, Can ve Elif", "sk1b": "Her tur “Aramızda en çok kim…” sorusuyla başlıyor.", "sk1t": "Soru", "altSk1": "Soru kartı: aramızda en çok kim “5 dakikaya oradayım” derken daha duştadır?", "skLoop": "Bir tur", "skPrivacy": "Reklam yok, veri toplanmıyor; isimler ve sorular cihazda kalıyor", "lPrivacy": "Gizlilik", "skPlayers": "Tek telefonda 3–8 kişi, internet gerekmez", "lPlayers": "Oyuncu", "skStackV": "Swift, yerel iOS", "skRole": "Tasarım, geliştirme ve yayın, tek başıma", "skLead": "Sanık Kim? arkadaş grupları için bir parti oyunu. Telefon elden ele dolaşıyor: “Aramızda en çok kim…” sorusu, gizli oylama, en çok oy alana 20 saniyelik savunma, sonra karar ve komik yeni bir unvan.", "skTitle": "Tek telefonda bir parti oyunu, App Store’da.", "skIconAlt": "Sanık Kim? simgesi", "dbCtaBody": "Daily Brew: Habit & Focus App Store’da ücretsiz.", "dbCtaTitle": "App Store’dan indir", "lnkAppStore": "App Store", "tsBv4": "997–1.000", "tsBv3": "0,5", "tsBv1": "8,5–10", "tsTitle": "Veri yağmuruna yetişen canlı bir piyasa ekranı.", "tsAlt": "Canlı Coinbase fiyatları, performans paneli ve BTC grafiğiyle Tickstream panosu", "navRole": "Frontend ve mobil geliştirici", "heroBadge": "Junior frontend ve React Native rollerine açığım", "heroCtaWork": "İşlerime göz at", "heroStackLabel": "Kullandığım araçlar", "heroCardsLabel": "Öne çıkan işler", "title": "Ayşe Çetin — Yazılım geliştirici", "metaDesc": "Ayşe Çetin'in portfolyosu: Tickstream, Daily Brew, Color Gates Puzzle, Sanık Kim?, stajlar ve önceki projeler.", "langLabel": "Dil", "navWork": "Diğer işler", "navContact": "İletişim", "heroKicker": "Frontend ve mobil geliştirici · Antalya", "heroTitle": "Web, mobil ve oyun ürünlerini ilk eskizden yayına kadar tasarlıyor ve geliştiriyorum.", "heroLead": "Aşağıda üçü var: ölçüp 60 FPS’te kalana kadar yeniden kurduğum canlı kripto piyasa ekranı Tickstream; piksel bir kafesi ve ana ekran widget’ları olan alışkanlık ve odak uygulaması Daily Brew; ve 10.000 level’lık süreli bir renk karıştırma bulmacası olan Color Gates. Ardından tek telefonla oynanan parti oyunu Sanık Kim? geliyor. Daily Brew, Color Gates ve Sanık Kim? App Store’da. Hepsinde ürün kararlarını, arayüzü ve kodu ben hazırladım. Aşağıda iki staj ve diğer projelerim de var.", "dbCardSub": "Alışkanlık, odak ve widget’lar · Expo, React Native", "cgCardSub": "Bulmaca oyunu · Next.js, Capacitor", "dbIconAlt": "Daily Brew uygulama ikonu", "dbTitle": "Alışkanlık, odak ve küçük bir kafe.", "dbLead": "Daily Brew bir alışkanlık takipçisi olarak başladı, zamanla günlük bir ritüele dönüştü. Alışkanlıklar cam sürahiyi dolduran reçeteler; odak oturumları kendi piksel kafenin tezgâhına bardak koyuyor; widget’lar, kilit ekranı ve Dynamic Island da günü uygulamayı açmadan gösteriyor.", "lRole": "Rol", "dbRole": "Ürün, arayüz ve geliştirme", "lStack": "Teknoloji", "lPlatform": "Platform", "dbPlatform": "iOS (App Store’da) ve Android, çevrimdışı öncelikli; widget’lar ve canlı etkinlikler iOS’ta", "lLangs": "Diller", "dbLangs": "Türkçe, İngilizce, Almanca", "altDb1": "Daily Brew ana ekranı: pikselli sürahi yarıya kadar dolu, 4 reçetenin 2’si demlendi, altta bu haftanın kafe bardakları", "altDb3": "Rapor yazmak için odak sayacı: 6:11 kaldı, 3 dökümün 3’ü, ortada bir fincan", "altDb2": "Koyu temada Kafen ekranı", "dbPanelCap": "Ana ekran, odak sayacı ve koyu temada kafe.", "altDb4": "Bugünün reçeteleri: okuma, sabah yürüyüşü, kod çalışması, 8 bardaktan 6’sı içilen su; aileyi arama bugün dinlenmede", "f1t": "Her alışkanlık bir reçete", "f1b": "Her reçetenin bir adı, hedefi ve ya belirli günleri ya da “haftada üç kez” gibi haftalık bir sayısı var; tek dokunuşluk alışkanlıklar, sayaçlar ve süreli demlemeler aynı listede duruyor. Her reçetenin kendi serisi var: dinlenme günleri seriyi bozmuyor, ayda bir de “filtre ıslak kaldı” hakkı kaçırılan bir günü affediyor.", "altDb5": "Tadım raporu: bu hafta 8 sa 28 dk odak, günlük çubuklar, odak başına süre ve bir yıllık demlemeler", "f2t": "Zaman nereye gitti", "f2b": "Tadım raporu haftanın odak süresini güne ve oturuma göre, en uzun demlemeyi ve dökülenleri, bir yılın demlemelerini de tek bir ızgarada gösteriyor.", "altDb6": "Günün tadımı: gövde, asidite ve denge puanları ile kısa bir not", "f3t": "Günün tadım notu", "f3b": "Kahve tadımından ödünç alınmış kısa bir akşam değerlendirmesi: gövde, asidite ve denge, bir de birkaç satır not.", "altDb7": "331 günlük Daily Brew serisini gösteren paylaşım kartı", "f4t": "Paylaşmak için tasarlandı", "f4b": "Serini gösteren, hikâyeye hazır bir kart. Tek dokunuşla kopyalanıp doğrudan Instagram hikâyesine yapıştırılıyor.", "altDb8": "Gün tamamlandı: sürahi yüzde 100 dolu, Perfect Brew rozetiyle", "altDb9": "Kafen ekranı: Corner Café adlı piksel bir kahve dükkânı, tezgâhında bu haftanın bardakları", "altDb10": "Odak penceresi: köken, bardak, içecek ve 5 dakikalık cetvelde süre seçimi", "cafeKicker": "Yeni · Kafe", "f6t": "Odaklandıkça kendi kafen dolar", "f6b": "Bir odak oturumu başlattığında sayaçta bir bardak doluyor. Bitince bardak, tabelasına kendi yazdığın adı taşıyan küçük piksel kafenin tezgâhına geliyor.", "k1t": "Uzun odak, zengin bardak", "k1b": "10 dakikada dolu, 25’te köpüklü, 50’de yanında ikramla. Her tam saat ayrı bir bardak; sürenin yarısına varmadan bırakılan dökülüyor.", "k2t": "Bardağın da içeceğin de senin", "k2b": "Kupa, çay bardağı, fincan; filtre, Türk kahvesi, Türk çayı, matcha, kışın da salep. Odaklandıkça yenileri açılıyor.", "k3t": "Bir yıl tek duvarda", "k3b": "Gün, hafta, ay ve yıl görünümleri. Yıl görünümünde her ay bardaklarla dolan bir raf.", "byKicker": "Uygulamanın dışında", "byTitle": "Günün, uygulamayı açmadan.", "byLead": "Daily Brew ana ekranda, kilit ekranında ve Dynamic Island’da da duruyor. Hepsi telefondaki aynı kayıtlardan, aynı piksel maskotla çiziliyor.", "w1t": "Bugün widget’ı", "w1b": "Günün demlemesi, kusursuz serin ve haftanın odağı; gününe göre sevinen, bekleyen ya da uyuyan bir çekirdek maskotla.", "w2t": "Seri widget’ları", "w2b": "Son yedi günüyle kusursuz gün serin ya da her biri kendi rengi ve serisiyle sekiz reçeteye kadar.", "w3t": "Kilit ekranı", "w3b": "Odaklandığın her saate minik bir kupa konan 24 saatlik bir şerit, köşe için de yuvarlak bir sürümü.", "w4t": "Canlı etkinlik", "w4b": "Akan bir demleme kilit ekranında ve Dynamic Island’da geri sayıyor. Duraklatınca donuyor, bitince “Hazır” yazıyor.", "byNote": "expo-widgets ile yapıldı: düzenler TypeScript’te yazılıp SwiftUI olarak çiziliyor. Zaman çizelgeleri önceden hazırlandığı için widget’lar uygulama açılmasa da gece yarısı sıfırlanıyor.", "altDb11": "Üç Daily Brew widget’ı olan ana ekran: reçete serileri, 4 günlük kusursuz seri ve maskotla bugünün 2/4’ü", "altDb12": "Akan bir Daily Brew odak oturumu olan kilit ekranı: 23:43 kaldı", "f5t": "Tamamlanan gün", "f5b": "Bütün reçeteler demlenince sürahi yüzde 100 doluyor, fincandan buhar yükseliyor ve gün “perfect brew” olarak işaretleniyor. Buradan tadım notunu düzenleyebilir ya da serini paylaşabilirsin.", "decKicker": "Ürün kararları", "d1t": "Reklam ritüele girmiyor", "d1b": "Uygulama ücretsiz ve AdMob banner’ları var, ama yalnızca Rapor ve Ayarlar ekranlarında. Ana ekranda ve sayaçta hiç reklam çıkmıyor, tam ekran reklam da yok.", "d2t": "Hesap gerekmiyor", "d2b": "Her şey çevrimdışı çalışıyor, kayıtlar telefonda kalıyor ve istediğin an JSON olarak dışa aktarılabiliyor. Sayaç arka planda akmaya devam ediyor, süre dolunca bildirim geliyor.", "cgIconAlt": "Color Gates uygulama ikonu", "cgTitle": "İki rengi karıştır, sonra bloğu dışarı kaydır.", "cgLead": "Ücretsiz, süreli bir renk karıştırma bulmacası. İki damlalı parçayı yan yana getirince yeni bir renge dönüşüyorlar; her blok tahtadan yalnızca kendi rengindeki kapıdan ve süre dolmadan çıkabiliyor. Anahtarlar, ipler ve raylar ilerleyen level’ları zorlaştırıyor.", "cgRole": "Oyun tasarımı, arayüz ve geliştirme", "cgStack": "Next.js, Capacitor 8, Phaser 3 (playable ad)", "lStarted": "Başlangıç", "cgStarted": "Temmuz 2026", "lRevenue": "Gelir modeli", "cgRevenue": "Yalnızca oyuncunun başlattığı AdMob ödüllü reklamları", "c1a": "10.000", "c1b": "level", "c2a": "3 karışım", "c2b": "mor, turuncu ve yeşil tahtada üretiliyor", "c3a": "4 dil", "c3b": "Türkçe, İngilizce, Almanca, Fransızca", "c4a": "Çevrimdışı", "c4b": "giriş yok, ilerleme cihazda kalıyor", "loopTitle": "Temel döngü", "altCg1": "Level 60 düğmesi ve etrafında altı yan etkinlik olan ana ekran", "s1t": "Ana ekran", "s1b": "Bir sonraki level’a giden tek büyük düğme, etrafında günlük etkinlikler ve yan oyunlar.", "altCg2": "1:01 sayacı, damlalı parçaları, anahtarları ve renkli kapıları olan Level 40 tahtası", "s2t": "Renk karıştırma", "s2b": "Kırmızıyı mavinin yanına sürükleyince tek bir mor blok oluyor. İlk level’lar bunu öğretiyor.", "altCg3": "Mor kapının altında kırmızı ve mavi damlalı parçaları olan öğretici level", "s3t": "İleri level’lar", "s3b": "Şekilli parçalar, anahtarlar, kilitler ve raylar aynı kuralı gerçek bulmacalara çeviriyor.", "altCg4": "Karıştırıcı güçlendiricisi seçili, damlalı parçaya dokunma ipucuyla", "s4t": "Güçlendiriciler", "s4b": "Karıştırıcı, boya fırçası, sünger ve kum saati takılınan level’larda yardım ediyor.", "metaTitle": "Yarın geri gelmek için sebepler", "altCg5": "Balon Şenliği, Göl Kenarı ve Deniz Feneri gibi mozaik resimleri olan manzara albümü", "m1t": "Manzara albümü", "m1b": "Geçilen her level bir mozaik parçası ekliyor, resim tamamlanana kadar.", "altCg6": "Beş küçük hedefli günlük görev defteri", "m2t": "Günlük görevler", "m2b": "Günde beş küçük hedef ve bir sonraki sete geri sayım.", "altCg7": "Noktalı yolun sonunda sandık olan Define Adası haritası", "m3t": "Define Adası", "m3b": "Her level bir yıldız kazandırıp haritadaki bir sonraki sandığa yaklaştırıyor.", "altCg8": "Renk katmanlı tüpleri olan Boya Sıralama yan oyunu", "m4t": "Yan oyunlar", "m4b": "Boya sıralama, günlük çark ve kabuk oyunu ilerledikçe birer birer açılıyor.", "hoodTitle": "Perde arkası", "u1t": "Bölümler üretiliyor, sonra çözülebilirliği kanıtlanıyor", "u1b": "Elle yapılmış üç öğretici level’dan sonrası saklanmıyor. Tohumlu bir üretici her bölümü numarasından kuruyor, bir çözücü bitirilebildiğini kontrol ediyor; ardından parçalar geri alınabilir kaydırmalarla renk damlalarına bölünüyor, yani bölüm çözülebilir kalıyor.", "u2t": "Oyunun kendi mantığıyla bir playable ad", "u2b": "Playable ad Phaser 3 ile yazıldı ve oyunun kendi tahta ve kapı mantığını kullanıyor. MRAID uyumlu yükleme butonu olan tek bir 0,8 MB HTML dosyası.", "u3t": "Kendi sunucum", "u3b": "Sıralama, kendi kurduğum bir Linux sunucusunda çalışıyor: HTTPS için Caddy, systemd altında Node, Drizzle ile SQLite, token ile kimlik doğrulama, istek sınırı ve gece yedekleri.", "u4t": "App Review süreci", "u4b": "İlk derleme bir iPadOS zorunluluğu yüzünden reddedildi; düzeltip yeniden gönderdim. Uyuyan özellik sayılabilecek sosyal özellikleri de 2.5.19 kuralı için kaldırdım. Renk karıştırmalı sürüm 18 Aralık 2026’dan beri App Store’da.", "ctaTitle": "Tarayıcıda dene", "ctaBody": "Oyunun HTML5 playable ad sürümünü de ben geliştirdim: ilk kapı kuralıyla (renk karıştırmadan önceki hâli) kısa tek bir level, reklam ağlarına hazır.", "ctaPlay": "Playable ad’i oyna", "workKicker": "Diğer işler", "workTitle": "Tez, stajlar ve projeler.", "workLead": "Color Gates’ten önce web, arka uç ve yapay zekâ projelerinde çalıştım: TÜBİTAK destekli bir tez, iki staj ve aşağıdaki projeler; hepsinin kodu açık.", "expTitle": "Deneyim", "e1m": "Temmuz – Ağustos 2026 · Denizli", "e1t": "Yazılım Stajyeri, Pro Yıldız Yazılım", "e1b": "Kapsamını ve önceliklerini staj sorumlumla birlikte belirlediğimiz SürüTakip’i geliştirdim. Ayrıca müşteri işleri teslim ettim: admin panelinden yönetilen bir Django kurumsal sitesi, sepet ve sipariş akışı olan bir e-ticaret sitesi ve oto yedek parçacıları için bir pazaryeri prototipi.", "e2m": "Ağustos – Eylül 2025", "e2t": "Yapay Zekâ Stajyeri, LLM ekibi, NewMind AI", "e2b": "RAG arama kalitesi için dense, BM25 ve hibrit aramayı kıyaslayan çalışmalara katkı verdim. Kıyaslama ve yük testlerini arayüzden çalıştıran bir FastAPI aracı yazdım; darboğazları bulmak için Prometheus ve Grafana panoları kurdum.", "projTitle": "Kodu açık projeler", "footTitle": "Frontend ya da React Native geliştirici mi arıyorsunuz? Konuşalım.", "footCv": "CV’yi indir (PDF)", "cvHref": "Ayse_Cetin_CV_TR.pdf", "footLoc": "Antalya · Uzaktan çalışmaya açığım", "lnkCode": "Kod", "featTitle": "Bitirme projesi", "daKicker": "Lisans tezi · TÜBİTAK 2209-A", "daTitle": "afet riskini sade bir dille anlatan sistem", "daBody": "Kullanıcı haritadan bir nokta seçip binasını tanımlıyor. CBS motoru literatüre dayalı ağırlıklarla deprem, heyelan ve sel riskini puanlıyor, puanı hangi etkenlerin belirlediğini gösteriyor ve kişiyi yürüyerek en yakın toplanma alanına yönlendiriyor. Takip sorularını yanıtlayan asistan, QLoRA ile ince ayar yaptığım Türkçe Llama 8B modeli; bu yüzden internetsiz çalışıyor.", "daS1a": "%97,5", "daS1b": "test yanıtında uydurma sayı yok", "daS2a": "Llama 8B", "daS2b": "QLoRA ile ince ayarlı, internetsiz", "daS3a": "3 afet", "daS3b": "deprem, heyelan ve sel", "daCode": "Kodu incele", "daAlt": "DisasterAI analiz ekranı: Seferihisar üzerinde deprem risk katmanı, 5 üzerinden 3,24 toplam risk ve etken katkıları", "q1t": "Sanayi Cep — oto yedek parça pazaryeri", "q1b": "Pro Yıldız stajımdaki pazaryeri ve dükkân yönetimi prototipi. Her alış ayrı bir stok partisi, satışlar FIFO ile maliyetleniyor; dükkân gerçek kârını görüyor.", "q2t": "Pro Yıldız — güvenlik sistemleri mağazası", "q2b": "Müşteri için e-ticaret sitesi: sepet, sipariş kodlu havale/EFT ödemesi, sipariş takibi ve yönetim paneli. Framework kullanmadan saf JavaScript.", "q3t": "Argüman madenciliği — NLP hattı", "q3b": "NewMind AI stajımdan: görüşleri cümle vektörleriyle konulara eşleştiriyor, sıfır atışla İddia, Kanıt, Karşı İddia veya Çürütme olarak etiketliyor ve her konuyu Flan-T5 ile özetliyor. 27.099 metin üzerinde çalıştırıldı.", "q4t": "CRM veritabanı — PostgreSQL", "q4b": "Ders projesi: iş kuralları PL/pgSQL ile yazılmış 13 tablolu bir CRM şeması; saklı yordamlar, stoku senkron tutan tetikleyiciler ve kampanya tepkisi görünümü.", "q5t": "HPC rehberi — Singularity / Apptainer", "q5b": "Kümede sudo olmadan ML ortamı kurmak için test edilmiş rehber: fakeroot ile yazılabilir sandbox, bind mount ve salt okunur .sif imajları.", "lnkLive": "Canlı demo", "lnkGuide": "Rehberi oku", "tsCardSub": "Canlı piyasa panosu · Next.js, React", "tsLead": "Tickstream, Coinbase’ten 20 kripto çiftini canlı emir defteri, fiyat grafiği, fiyat alarmları ve sanal parayla alım satımla birlikte akıtıyor. Önce basit bir sürüm yazdım ve yavaşlatılmış CPU’da 8,5–10 FPS ölçtüm; sonra render yolunu saniyede 1.000 güncellemede 60 FPS’te kalana kadar yeniden kurdum.", "tsRole": "Tasarım, frontend ve performans çalışması", "tsLData": "Veri", "tsData": "Coinbase’in açık WebSocket ve REST uçları, API anahtarı yok", "tsLTests": "Testler", "tsTests": "19 dosyada 201 test, Vitest, TypeScript strict", "tsC1b": "6 kat yavaş CPU’da saniyede 1.000 mesajla, öncesi 8,5–10", "tsC2a": "19–27 ms", "tsC2b": "ortalama gecikme, öncesi 430 ms", "tsC3a": "0,5", "tsC3b": "mesaj başına satır render’ı, öncesi 20", "tsC4a": "34.000", "tsC4b": "BTC emir defterinde sıralı tutulan seviye", "tsAltBook": "Derinlik çubukları, spread ve 24 saatlik grafikle ETH emir defteri", "tsStageCap": "Canlı Coinbase verisi: performans paneli, izleme listesi, 24 saatlik grafik ve derinlik çubuklu emir defteri.", "tsDoTitle": "Sadece göstermek için değil, test etmek için yapıldı", "tsAltSim": "Saniyede 1.000 mesajda 60 FPS’te kalan simülatör ve simüle veri uyarısı", "tsF1t": "Zorlamak için bir simülatör", "tsF1b": "Bir kaydırıcı saniyede 10 ile 1.000 arası mesaj gönderiyor; her biri gerçek bir soket gibi kendi görevinde geliyor, böylece ölçümler kodu olduğundan iyi göstermiyor. Simüle fiyatlar her zaman etiketli, grafik ve emir defteri gizleniyor.", "tsAltStale": "Bağlantı koptu: soluk fiyatlar, duraklatma uyarısı ve yeniden bağlanma geri sayımı", "tsF2t": "Bağlantı kopunca da dürüst", "tsF2b": "Fiyatlar soluklaşıp ne kadar eski olduklarını gösteriyor, rozet bir sonraki denemeye geri sayıyor; Drop connection düğmesiyle toparlanmasını izleyebiliyorsun.", "tsAltPf": "ETH ve BTC pozisyonları, ortalama maliyet ve gerçekleşmemiş kâr/zararla simüle portföy", "tsF3t": "Sanal parayla alım satım", "tsF3b": "Piyasa emri, ortalama dolum fiyatını ve fiyat etkisini tahmin etmek için canlı emir defterini dolaşıyor, sonra 10.000 dolarlık deneme hesabında gerçekleşiyor. Portföy, ortalama maliyeti ve kârı canlı fiyatlarla izliyor.", "tsMeasTitle": "Önce ve sonra, ölçerek", "tsNaive": "Basit", "tsShipped": "Yayında", "tsM1": "Saniyedeki kare", "tsM2": "Ortalama gecikme", "tsM3": "Mesaj başına satır render’ı", "tsM4": "Saniyede işlenen mesaj", "tsMeasNote": "Chrome’un 6 kat CPU yavaşlatmasıyla saniyede 1.000 mesaj; bu, düşük seviye bir telefona yakın. Aralıklar ayrı ölçümlerden; yöntem ve ham sayılar README’de.", "tsU1t": "Her karede tek güncelleme", "tsU1b": "Güncellemeler, her coin için yalnızca son değeri tutan bir haritada birikiyor. Tek bir animasyon karesi bu paketi store’a veriyor; iş mesaj hızını değil ekranı takip ediyor.", "tsU2t": "Yalnızca değişen satır render ediliyor", "tsU2b": "Her satır kendi coin’ine abone, değişmeyen satırlar aynı nesne olarak kalıyor. Bir mesaj artık yirmi yerine yaklaşık yarım satır render’ına mal oluyor.", "tsU3k": "İkili arama", "tsU3t": "34.000 seviyelik emir defteri", "tsU3b": "Her taraf ikili aramayla güncellenen sıralı bir dizi; panel yalnızca görünen ilk on seviye değişince yeniden çiziliyor.", "tsU4t": "Kendi kendine yeniden bağlanıyor", "tsU4b": "Jitter’lı üstel bekleme, 10 saniyelik sessizlik bekçisi ve yeniden abonelik; hepsi React’ten de Coinbase’ten de habersiz bir soket sınıfında.", "tsCtaTitle": "Tarayıcıda aç", "tsCtaBody": "Canlı demo gerçek Coinbase verisiyle çalışıyor. Simülatörü saniyede 1.000 mesaja çıkar, sonra Drop connection’a bas.", "tsCode": "Kod ve vaka çalışması"}};
-function apply(l){var t=D[l];document.documentElement.lang=l;document.title=t.title;
-var m=document.querySelector('meta[name=description]');if(m)m.content=t.metaDesc;
-document.querySelectorAll('[data-i18n]').forEach(function(n){n.textContent=t[n.getAttribute('data-i18n')]});
-document.querySelectorAll('[data-i18n-alt]').forEach(function(n){n.alt=t[n.getAttribute('data-i18n-alt')]});
-document.querySelectorAll('[data-i18n-href]').forEach(function(n){n.href=t[n.getAttribute('data-i18n-href')]});
-document.querySelectorAll('[data-i18n-aria]').forEach(function(n){n.setAttribute('aria-label',t[n.getAttribute('data-i18n-aria')])});
-document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-lang')===l))});}
-var l='en';try{var s=localStorage.getItem('portfolio-lang');if(s==='en'||s==='tr')l=s;else if((navigator.language||'').toLowerCase().indexOf('tr')===0)l='tr';}catch(e){}
-if(l!=='en')apply(l);
-document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-lang');apply(v);try{localStorage.setItem('portfolio-lang',v)}catch(e){}})});})();</script>
+<dialog id="d-ts" aria-labelledby="t-ts"><div class="dlg">
+<div class="dlg-top"><h2 id="t-ts" translate="no">Tickstream</h2><form method="dialog"><button class="link" data-i18n="close">Close</button></form></div>
+<p class="lead" data-i18n="tsLead">Tickstream streams 20 crypto pairs from Coinbase, with a live order book, charts, price alerts and play-money trading. I built the obvious version first, measured where it choked, then rebuilt the render path.</p><p class="m" data-i18n="tsFacts">Next.js 16, React 19, TypeScript and Zustand. 201 tests. Design, frontend and performance work by me.</p>
+<div class="acts"><a class="btn" href="https://tickstream-azure.vercel.app/" data-i18n="live">Live demo</a><a class="link" href="https://github.com/aysecetin/tickstream" data-i18n="tsCode">Read the code and case study</a></div>
+<div class="screens land" tabindex="0" role="group" aria-label="Screens" data-i18n-aria="screens"><ol>
+<li><figure><img src="assets/ts-live.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Tickstream dashboard with live Coinbase prices, the performance panel and a BTC chart" data-i18n-alt="tsA1"></figure><h3 data-i18n="ts1">Live prices</h3><p data-i18n="ts1b">Watchlist, 24-hour chart and a performance panel that reports on the page itself.</p></li>
+<li><figure><img src="assets/ts-sim.webp" width="1400" height="875" loading="lazy" decoding="async" alt="Simulator at 1,000 messages a second holding 60 FPS, with a simulated-data banner" data-i18n-alt="tsA2"></figure><h3 data-i18n="ts2">Stress simulator</h3><p data-i18n="ts2b">A slider sends 10 to 1,000 messages a second. Simulated prices are always labeled.</p></li>
+<li><figure><img src="assets/ts-stale.webp" width="1400" height="875" loading="lazy" decoding="async" alt="Connection lost: prices dimmed, a paused notice and a reconnect countdown" data-i18n-alt="tsA3"></figure><h3 data-i18n="ts3">Lost connection</h3><p data-i18n="ts3b">Prices dim and show their age while a countdown runs to the next retry.</p></li>
+<li><figure><img src="assets/ts-portfolio.webp" width="1400" height="420" loading="lazy" decoding="async" alt="Simulated portfolio with ETH and BTC positions, average cost and unrealized profit" data-i18n-alt="tsA4"></figure><h3 data-i18n="ts4">Practice trading</h3><p data-i18n="ts4b">Orders walk the live order book to estimate the fill price, then fill a $10,000 practice account.</p></li>
+</ol></div>
+<div class="measure"><div><h3 class="sub" data-i18n="tsM">Measured before and after</h3><p data-i18n="tsMb">1,000 messages a second with Chrome’s 6× CPU slowdown, close to a low-end phone. Ranges come from separate runs; the method and raw numbers are in the README.</p></div>
+<table><thead><tr><td></td><th scope="col" data-i18n="tsBefore">First version</th><th scope="col" data-i18n="tsAfter">Shipped</th></tr></thead><tbody>
+<tr><th scope="row" data-i18n="tsR1">Frames per second</th><td data-i18n="tsV1">8.5–10</td><td>60</td></tr>
+<tr><th scope="row" data-i18n="tsR2">Average latency</th><td>430 ms</td><td>19–27 ms</td></tr>
+<tr><th scope="row" data-i18n="tsR3">Row renders per message</th><td>20</td><td data-i18n="tsV3">0.5</td></tr>
+<tr><th scope="row" data-i18n="tsR4">Messages handled per second</th><td>574–666</td><td data-i18n="tsV4">997–1,000</td></tr>
+</tbody></table></div>
+<div class="built"><h3 class="sub" data-i18n="how">How it’s built</h3><div class="notes">
+<div><h3 data-i18n="tsN1">One update per frame</h3><p data-i18n="tsN1b">Incoming prices wait in a map that keeps only the latest one per coin. Each animation frame hands over one batch, so the work follows the screen, not the message rate.</p></div>
+<div><h3 data-i18n="tsN2">Only the changed row renders</h3><p data-i18n="tsN2b">Each row subscribes to its own coin, and unchanged rows keep their object identity.</p></div>
+<div><h3 data-i18n="tsN3">A 34,000-level order book</h3><p data-i18n="tsN3b">Each side is a sorted array updated with binary search. The panel re-renders only when the visible top ten change.</p></div>
+<div><h3 data-i18n="tsN4">It reconnects on its own</h3><p data-i18n="tsN4b">Exponential backoff with jitter, a 10-second silence check and resubscription, in a socket class that knows nothing about React.</p></div>
+</div></div>
+</div></dialog>
+<dialog id="d-db" aria-labelledby="t-db"><div class="dlg">
+<div class="dlg-top"><h2 id="t-db" translate="no">Daily Brew</h2><form method="dialog"><button class="link" data-i18n="close">Close</button></form></div>
+<p class="lead" data-i18n="dbLead">A habit and focus app built around pour-over coffee. It works offline, needs no account and comes in Turkish, English and German.</p><p class="m" data-i18n="dbFacts">Expo, React Native, TypeScript and SQLite. Product, interface and development by me. Free on the App Store.</p>
+<div class="acts"><a class="btn" href="https://apps.apple.com/app/daily-brew/id6825272465" data-i18n="store">App Store</a><a class="link" href="https://github.com/aysecetin/daily-brew" data-i18n="dbMore">See the design notes</a></div>
+<div class="screens" tabindex="0" role="group" aria-label="Screens" data-i18n-aria="screens"><ol>
+<li><figure><img src="assets/db-home.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Daily Brew home screen: the pixel carafe is half full, 2 of 4 recipes brewed" data-i18n-alt="dbA1"></figure><h3 data-i18n="db1">The day is a carafe</h3><p data-i18n="db1b">Finish a habit and the coffee rises. When every recipe is brewed, the day is marked a perfect brew, and you can write a tasting note or share your streak.</p></li>
+<li><figure><img src="assets/db-recipes.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Today’s recipes: reading, morning walk, coding practice and 6 of 8 glasses of water" data-i18n-alt="dbA2"></figure><h3 data-i18n="db2">Every habit is a recipe</h3><p data-i18n="db2b">Set days or a weekly count, one tap, a counter or a timer. Rest days don’t break a streak, and once a month a missed day is forgiven.</p></li>
+<li><figure><img src="assets/db-cafe.webp" width="660" height="1434" loading="lazy" decoding="async" alt="A pixel coffee shop called Corner Café with this week’s cups on the counter" data-i18n-alt="dbA3"></figure><h3 data-i18n="db3">Your own pixel café</h3><p data-i18n="db3b">Each focus session puts a cup on the counter of a café you name. Longer focus makes a richer cup; stop before halfway and it spills.</p></li>
+<li><figure><img src="assets/db-picker.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Focus sheet: origin, cup, drink and a length ruler" data-i18n-alt="dbA4"></figure><h3 data-i18n="db4">Pick the cup and the drink</h3><p data-i18n="db4b">Mugs, tea glasses, filter, Turkish coffee, matcha, and salep in winter. New ones unlock as you focus.</p></li>
+<li><figure><img src="assets/db-report.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Tasting report: 8 h 28 min of focus this week, daily bars and a year of brews" data-i18n-alt="dbA5"></figure><h3 data-i18n="db5">Where the time went</h3><p data-i18n="db5b">A weekly report by day and by session, and a whole year of brews on one grid.</p></li>
+<li><figure><img src="assets/db-widgets.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Home Screen with three Daily Brew widgets" data-i18n-alt="dbA6"></figure><h3 data-i18n="db6">On the Home Screen</h3><p data-i18n="db6b">Widgets show today’s brew and your streaks, with a bean mascot that cheers, waits or sleeps depending on your day.</p></li>
+<li><figure><img src="assets/db-lock.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Lock Screen with a running focus session, 23:43 left" data-i18n-alt="dbA7"></figure><h3 data-i18n="db7">On the Lock Screen</h3><p data-i18n="db7b">A running session counts down as a Live Activity, on the Lock Screen and in the Dynamic Island.</p></li>
+</ol></div>
+
+<div class="built"><h3 class="sub" data-i18n="dbHow">Decisions behind it</h3><div class="notes">
+<div><h3 data-i18n="dbN1">Ads stay out of the ritual</h3><p data-i18n="dbN1b">Banners appear only on the Report and Settings screens. The home screen and the timer never show one, and there are no full-screen ads.</p></div>
+<div><h3 data-i18n="dbN2">Your records stay yours</h3><p data-i18n="dbN2b">Everything is stored on the phone in SQLite and can be exported as JSON at any time.</p></div>
+<div><h3 data-i18n="dbN3">Widgets in TypeScript</h3><p data-i18n="dbN3b">Built with expo-widgets and drawn as SwiftUI. Timelines are prepared ahead, so they reset at midnight even if the app stays closed.</p></div>
+</div></div>
+</div></dialog>
+<dialog id="d-cg" aria-labelledby="t-cg"><div class="dlg">
+<div class="dlg-top"><h2 id="t-cg" translate="no">Color Gates</h2><form method="dialog"><button class="link" data-i18n="close">Close</button></form></div>
+<p class="lead" data-i18n="cgLead">Put two drops side by side and they become a new color, then slide the block out through its own gate. 10,000 timed levels, four languages, no login.</p><p class="m" data-i18n="cgFacts">Next.js, TypeScript and Capacitor. Game design, interface and development by me. Free on the App Store, with ads only when the player asks for a reward.</p>
+<div class="acts"><a class="btn" href="https://apps.apple.com/app/color-gates-puzzle/id6821703067" data-i18n="store">App Store</a><a class="link" href="https://colorgatespuzzle.com.tr/playable" data-i18n="cgPlay">Try the playable ad</a></div>
+<div class="screens" tabindex="0" role="group" aria-label="Screens" data-i18n-aria="screens"><ol>
+<li><figure><img src="assets/cg-board.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Level 40 board with a 1:01 timer, drop pieces, keys and colored gates" data-i18n-alt="cgA1"></figure><h3 data-i18n="cg1">One rule, real puzzles</h3><p data-i18n="cg1b">Shaped pieces, keys, locks, ropes and rails keep changing what the same rule asks of you.</p></li>
+<li><figure><img src="assets/cg-boosters.webp" width="660" height="1434" loading="lazy" decoding="async" alt="The mixer booster selected, with a hint to tap a drop piece" data-i18n-alt="cgA2"></figure><h3 data-i18n="cg2">Help when you’re stuck</h3><p data-i18n="cg2b">A mixer, a paintbrush, a sponge and an hourglass.</p></li>
+<li><figure><img src="assets/cg-album.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Scene album with mosaic pictures such as Balloon Fair, Lakeside and Lighthouse" data-i18n-alt="cgA3"></figure><h3 data-i18n="cg3">Scene album</h3><p data-i18n="cg3b">Every cleared level adds a mosaic piece until the picture is complete.</p></li>
+<li><figure><img src="assets/cg-island.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Treasure Island map with a chest at the end of a dotted path" data-i18n-alt="cgA4"></figure><h3 data-i18n="cg4">Treasure Island</h3><p data-i18n="cg4b">Each level earns a star and moves you toward the next chest. Five daily tasks add coins along the way.</p></li>
+<li><figure><img src="assets/cg-paint.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Paint Sorting side game with layered tubes" data-i18n-alt="cgA5"></figure><h3 data-i18n="cg5">Side games</h3><p data-i18n="cg5b">Paint sorting, a daily wheel and a shell game open one by one.</p></li>
+</ol></div>
+
+<div class="built"><h3 class="sub" data-i18n="how">How it’s built</h3><div class="notes">
+<div><h3 data-i18n="cgN1">Levels proven solvable</h3><p data-i18n="cgN1b">After three hand-made tutorials, a seeded generator builds each level from its number and a solver checks it can be cleared before you see it.</p></div>
+<div><h3 data-i18n="cgN2">An ad you can play</h3><p data-i18n="cgN2b">A single 0.8 MB HTML file made with Phaser 3, reusing the game’s own board and gate logic.</p></div>
+<div><h3 data-i18n="cgN3">My own server</h3><p data-i18n="cgN3b">The leaderboard runs on a Linux server I set up: Caddy, Node under systemd, SQLite, rate limits and nightly backups.</p></div>
+<div><h3 data-i18n="cgN4">Getting through App Review</h3><p data-i18n="cgN4b">The first build was rejected over an iPadOS requirement. I fixed it and resubmitted, and the game went live on December 18, 2026.</p></div>
+</div></div>
+</div></dialog>
+<dialog id="d-sk" aria-labelledby="t-sk"><div class="dlg">
+<div class="dlg-top"><h2 id="t-sk" translate="no">Sanık Kim?</h2><form method="dialog"><button class="link" data-i18n="close">Close</button></form></div>
+<p class="lead" data-i18n="skLead">A party game called Who’s Guilty? in English. Play the Classic, Office and Family packs, or write your own questions.</p><p class="m" data-i18n="skFacts">Swift and SwiftUI. Designed, built and released by me. No ads, no data collected, no internet needed.</p>
+<div class="acts"><a class="btn" href="https://apps.apple.com/app/san%C4%B1k-kim/id6846457951" data-i18n="store">App Store</a></div>
+<div class="screens" tabindex="0" role="group" aria-label="Screens" data-i18n-aria="screens"><ol>
+<li><figure><img src="assets/sk-q.webp" width="540" height="960" loading="lazy" decoding="async" alt="A question card: who among us says “I’ll be there in 5 minutes” while still in the shower?" data-i18n-alt="skA1"></figure><h3 data-i18n="sk1">1. The question</h3><p data-i18n="sk1b">“Who among us is most likely to…”</p></li>
+<li><figure><img src="assets/sk-vote.webp" width="540" height="960" loading="lazy" decoding="async" alt="Secret vote screen with six players: Ali, Ayşe, Mert, Zeynep, Can and Elif" data-i18n-alt="skA2"></figure><h3 data-i18n="sk2">2. Secret votes</h3><p data-i18n="sk2b">The phone goes around and everyone votes.</p></li>
+<li><figure><img src="assets/sk-defense.webp" width="540" height="960" loading="lazy" decoding="async" alt="Defense screen: Zeynep’s 20-second countdown is at 4" data-i18n-alt="skA3"></figure><h3 data-i18n="sk3">3. The defense</h3><p data-i18n="sk3b">The top pick gets 20 seconds to talk their way out.</p></li>
+<li><figure><img src="assets/sk-guilty.webp" width="540" height="960" loading="lazy" decoding="async" alt="Verdict screen: Zeynep is guilty, with the new title Minister of Delays" data-i18n-alt="skA4"></figure><h3 data-i18n="sk4">4. The verdict</h3><p data-i18n="sk4b">Guilty or acquitted, plus a funny new title.</p></li>
+</ol></div>
+
+</div></dialog>
+
+<script>
+(function(){
+/* İngilizce metin HTML'in içinde; burada yalnızca Türkçesi var. */
+var TR={
+title:"Ayşe Çetin, frontend ve mobil geliştirici",
+desc:"Ayşe Çetin uygulama tasarlıyor, geliştiriyor ve yayınlıyor. Üçü App Store’da: Daily Brew, Color Gates Puzzle ve Sanık Kim? Junior frontend ve React Native rollerine açık.",
+skip:"İçeriğe geç",
+navLabel:"Ana menü",
+navWork:"Projeler",
+langLabel:"Dil",
+navContact:"İletişim",
+h1:"Uygulama tasarlıyor, geliştiriyor, yayınlıyorum.",
+lead:"Ben Ayşe, React, React Native ve TypeScript ile çalışan bir frontend ve mobil geliştiriciyim. Üç uygulamam App Store’da. Junior frontend ya da React Native rolü arıyorum.",
+cv:"CV’mi indir (PDF)",
+gLabel:"Mini bulmaca",
+gAgain:"Baştan başla",
+tsLead:"Tickstream, Coinbase’ten 20 kripto çiftini canlı emir defteri, grafikler, fiyat alarmları ve sanal parayla alım satımla birlikte gösteriyor. Önce akla gelen ilk sürümü yazdım, nerede tıkandığını ölçtüm, sonra ekrana çizim kısmını yeniden kurdum.",
+tsFacts:"Next.js 16, React 19, TypeScript ve Zustand. 201 test. Tasarım, frontend ve performans çalışması bana ait.",
+tsCode:"Kodu ve vaka çalışmasını oku",
+tsA1:"Canlı Coinbase fiyatları, performans paneli ve BTC grafiğiyle Tickstream panosu",
+tsA2:"Saniyede 1.000 mesajda 60 karede kalan simülatör ve simüle veri uyarısı",
+tsA3:"Bağlantı koptu: soluk fiyatlar, duraklatma uyarısı ve yeniden bağlanma geri sayımı",
+tsA4:"ETH ve BTC pozisyonları, ortalama maliyet ve gerçekleşmemiş kârla simüle portföy",
+ts1:"Canlı fiyatlar",
+ts1b:"İzleme listesi, 24 saatlik grafik ve sayfanın kendi performansını gösteren bir panel.",
+ts2:"Stres simülatörü",
+ts2b:"Bir kaydırıcı saniyede 10 ile 1.000 arası mesaj gönderiyor. Simüle fiyatlar her zaman etiketli.",
+ts3:"Kopan bağlantı",
+ts3b:"Bir sonraki denemeye geri sayılırken fiyatlar soluklaşıyor ve ne kadar eski olduklarını gösteriyor.",
+ts4:"Deneme alım satımı",
+ts4b:"Emirler dolum fiyatını canlı emir defterinden tahmin ediyor, sonra 10.000 dolarlık deneme hesabında gerçekleşiyor.",
+tsM:"Önce ve sonra, ölçerek",
+tsMb:"İşlemci 6 kat yavaşlatılmışken saniyede 1.000 mesaj; düşük seviye bir telefona yakın. Aralıklar ayrı ölçümlerden, yöntem ve ham sayılar GitHub’da.",
+tsBefore:"İlk sürüm",
+tsAfter:"Yayındaki",
+tsR1:"Saniyedeki kare",
+tsR2:"Ortalama gecikme",
+tsR3:"Mesaj başına çizilen satır",
+tsR4:"Saniyede işlenen mesaj",
+tsV1:"8,5–10",
+tsV3:"0,5",
+tsV4:"997–1.000",
+how:"Nasıl yapıldı",
+tsN1:"Her karede tek güncelleme",
+tsN1b:"Gelen fiyatlar, her coin için yalnızca son değeri tutan bir haritada bekliyor. Her animasyon karesi tek bir paket teslim ediyor; iş mesaj hızını değil ekranı takip ediyor.",
+tsN2:"Yalnızca değişen satır çiziliyor",
+tsN2b:"Her satır kendi coin’ine abone, değişmeyen satırlar aynı nesne olarak kalıyor.",
+tsN3:"34.000 seviyelik emir defteri",
+tsN3b:"Her taraf ikili aramayla güncellenen sıralı bir dizi. Panel yalnızca görünen ilk on seviye değişince yeniden çiziliyor.",
+tsN4:"Kendi kendine yeniden bağlanıyor",
+tsN4b:"Bekleme süresini her denemede uzatıyor, 10 saniye sessizlikte bağlantıyı yeniliyor. Bu kod React’ten bağımsız bir sınıfta.",
+dbLead:"V60 demleme etrafında kurulmuş bir alışkanlık ve odak uygulaması. İnternetsiz çalışıyor, hesap istemiyor; Türkçe, İngilizce ve Almanca.",
+dbFacts:"Expo, React Native, TypeScript ve SQLite. Ürün, arayüz ve geliştirme bana ait. App Store’da ücretsiz.",
+dbMore:"Tasarım notlarını gör",
+dbA1:"Daily Brew ana ekranı: pikselli sürahi yarıya kadar dolu, 4 reçetenin 2’si demlendi",
+dbA2:"Bugünün reçeteleri: okuma, sabah yürüyüşü, kod çalışması ve 8 bardaktan 6’sı içilen su",
+dbA3:"Corner Café adlı piksel bir kahve dükkânı, tezgâhında bu haftanın bardakları",
+dbA4:"Odak penceresi: köken, bardak, içecek ve süre cetveli",
+dbA5:"Tadım raporu: bu hafta 8 sa 28 dk odak, günlük çubuklar ve bir yıllık demlemeler",
+dbA6:"Üç Daily Brew widget’ı olan ana ekran",
+dbA7:"Akan bir odak oturumu olan kilit ekranı, 23:43 kaldı",
+db1:"Gün bir sürahi",
+db1b:"Bir alışkanlığı bitirince kahve yükseliyor. Hepsi demlenince gün “kusursuz demleme” oluyor; istersen tadım notu yazıyor ya da serini paylaşıyorsun.",
+db2:"Her alışkanlık bir reçete",
+db2b:"Belirli günler ya da haftalık sayı; tek dokunuş, sayaç ya da süre. Dinlenme günleri seriyi bozmuyor, ayda bir kaçırılan gün de affediliyor.",
+db3:"Kendi piksel kafen",
+db3b:"Her odak oturumu, adını senin koyduğun kafenin tezgâhına bir bardak koyuyor. Uzun odak bardağı zenginleştiriyor; yarıya varmadan bırakırsan dökülüyor.",
+db4:"Bardağını ve içeceğini seç",
+db4b:"Kupa, çay bardağı, filtre, Türk kahvesi, matcha, kışın da salep. Odaklandıkça yenileri açılıyor.",
+db5:"Zaman nereye gitti",
+db5b:"Güne ve oturuma göre haftalık rapor, bir yılın demlemeleri de tek ızgarada.",
+db6:"Ana ekranda",
+db6b:"Widget’lar bugünün demlemesini ve serilerini gösteriyor; çekirdek maskot gününe göre seviniyor, bekliyor ya da uyuyor.",
+db7:"Kilit ekranında",
+db7b:"Akan oturum, canlı etkinlik olarak kilit ekranında ve Dynamic Island’da geri sayıyor.",
+dbHow:"Arkasındaki kararlar",
+dbN1:"Reklam ritüele girmiyor",
+dbN1b:"Banner’lar yalnızca Rapor ve Ayarlar ekranlarında. Ana ekranda ve sayaçta hiç çıkmıyor, tam ekran reklam da yok.",
+dbN2:"Kayıtların sende kalıyor",
+dbN2b:"Her şey telefonda, SQLite’ta duruyor ve istediğin an JSON olarak dışa aktarılabiliyor.",
+dbN3:"TypeScript’le yazılan widget’lar",
+dbN3b:"expo-widgets ile yapıldı, SwiftUI olarak çiziliyor. Zaman çizelgeleri önceden hazır; uygulama kapalı kalsa da gece yarısı sıfırlanıyorlar.",
+cgLead:"İki damlayı yan yana getirince yeni bir renk oluyor, blok da kendi rengindeki kapıdan çıkıyor. 10.000 süreli bölüm, dört dil, giriş yok.",
+cgFacts:"Next.js, TypeScript ve Capacitor. Oyun tasarımı, arayüz ve geliştirme bana ait. App Store’da ücretsiz; reklam yalnızca oyuncu ödül isteyince çıkıyor.",
+cgPlay:"Oynanabilir reklamı dene",
+cgA1:"40. bölüm: 1:01 sayacı, damlalı parçalar, anahtarlar ve renkli kapılar",
+cgA2:"Karıştırıcı seçili, damlalı parçaya dokunma ipucuyla",
+cgA3:"Balon Şenliği, Göl Kenarı ve Deniz Feneri gibi mozaik resimleri olan manzara albümü",
+cgA4:"Noktalı yolun sonunda sandık olan Define Adası haritası",
+cgA5:"Renk katmanlı tüpleri olan Boya Sıralama yan oyunu",
+cg1:"Tek kural, gerçek bulmacalar",
+cg1b:"Şekilli parçalar, anahtarlar, kilitler, ipler ve raylar aynı kuralı her seferinde başka bir soruya çeviriyor.",
+cg2:"Takılınca yardım",
+cg2b:"Karıştırıcı, boya fırçası, sünger ve kum saati.",
+cg3:"Manzara albümü",
+cg3b:"Geçilen her bölüm bir mozaik parçası ekliyor, resim tamamlanana kadar.",
+cg4:"Define Adası",
+cg4b:"Her bölüm bir yıldız kazandırıp bir sonraki sandığa yaklaştırıyor. Beş günlük görev de yol boyunca altın veriyor.",
+cg5:"Yan oyunlar",
+cg5b:"Boya sıralama, günlük çark ve kabuk oyunu birer birer açılıyor.",
+cgN1:"Çözülebilirliği kanıtlı bölümler",
+cgN1b:"Elle yapılmış üç öğreticiden sonra her bölümü numarasından bir üretici kuruyor; sen görmeden önce bir çözücü bitirilebildiğini kontrol ediyor.",
+cgN2:"Oynanabilen bir reklam",
+cgN2b:"Phaser 3 ile yapılmış tek bir 0,8 MB HTML dosyası; oyunun kendi tahta ve kapı mantığını kullanıyor.",
+cgN3:"Kendi sunucum",
+cgN3b:"Sıralama, kendi kurduğum bir Linux sunucusunda çalışıyor: Caddy, systemd altında Node, SQLite, istek sınırı ve gece yedekleri.",
+cgN4:"App Store incelemesinden geçmek",
+cgN4b:"İlk derleme bir iPadOS zorunluluğu yüzünden reddedildi. Düzeltip yeniden gönderdim, oyun 18 Aralık 2026’da yayına girdi.",
+skLead:"“Aramızda en çok kim…” diye başlayan bir parti oyunu. Klasik, Ofis ve Aile paketleriyle oynayın ya da kendi sorularınızı yazın.",
+skFacts:"Swift ve SwiftUI. Tasarımı, geliştirmesi ve yayını bana ait. Reklam yok, veri toplanmıyor, internet gerekmiyor.",
+skA1:"Soru kartı: aramızda en çok kim “5 dakikaya oradayım” derken daha duştadır?",
+skA2:"Altı oyunculu gizli oy ekranı: Ali, Ayşe, Mert, Zeynep, Can ve Elif",
+skA3:"Savunma ekranı: Zeynep’in 20 saniyelik geri sayımı 4’te",
+skA4:"Karar ekranı: Zeynep suçlu, yeni unvanı Gecikme Bakanı",
+sk1:"1. Soru",
+sk1b:"“Aramızda en çok kim…”",
+sk2:"2. Gizli oy",
+sk2b:"Telefon elden ele dolaşıyor, herkes oy veriyor.",
+sk3:"3. Savunma",
+sk3b:"En çok oy alanın kendini savunmak için 20 saniyesi var.",
+sk4:"4. Karar",
+sk4b:"Suçlu ya da beraat, bir de komik yeni bir unvan.",
+wH:"Yayındaki işlerim",
+exH:"Deneyim ve eğitim",
+ex1:"Yazılım Stajyeri, Pro Yıldız Yazılım",
+ex1m:"Temmuz – Ağustos 2026, Denizli",
+ex1b:"Sürü yönetim platformu SürüTakip’i geliştirdim; bir kurumsal site, bir e-ticaret sitesi ve bir pazaryeri prototipi teslim ettim.",
+ex2:"Yapay Zekâ Stajyeri, NewMind AI",
+ex2m:"Ağustos – Eylül 2025",
+ex2b:"Dil modeli ekibinde arama yöntemlerini kıyaslayan çalışmalara katkı verdim. FastAPI ile bir test aracı, Grafana ile izleme panoları kurdum.",
+ex3:"Yönetim Bilişim Sistemleri lisansı",
+ex3m:"Pamukkale Üniversitesi, Haziran 2026 mezunu",
+prH:"Diğer projeler",
+p1:"Sanayi Cep",
+p1b:"Oto yedek parçacıları için pazaryeri ve stok yönetimi prototipi. Pro Yıldız stajımdan.",
+p2:"Pro Yıldız güvenlik mağazası",
+p2b:"Sepeti, sipariş takibi ve yönetim paneli olan bir müşteri e-ticaret sitesi.",
+p3:"Argüman madenciliği",
+p3b:"27.099 görüşü konulara ayırıyor, argümanlarını etiketliyor ve özetliyor. NewMind AI stajımdan.",
+p4:"CRM veritabanı",
+p4b:"Saklı yordamları ve stoku eşit tutan tetikleyicileri olan 13 tablo. Ders projesi.",
+p5:"HPC’de yapay zekâ ortamı",
+p5b:"Ortak bir kümede sudo yetkisi olmadan ortam kurmak için test edilmiş rehber.",
+live:"Canlı demo",
+code:"Kod",
+guide:"Rehberi oku",
+fH:"Konuşalım",
+fB:"Antalya’dayım, uzaktan çalışmaya açığım.",
+navExp:"Deneyim",
+mail:"Bana e-posta yaz",
+store:"App Store",
+more:"Ayrıntılar",
+close:"Kapat",
+screens:"Ekranlar",
+tsAria:"Tickstream, canlı demo",
+dbAria:"Daily Brew, App Store",
+cgAria:"Color Gates, App Store",
+skAria:"Sanık Kim?, App Store",
+tsCard:"Canlı kripto piyasa ekranı. İlk sürüm ağır yükte saniyede yaklaşık 9 kareye düşüyordu; ölçtüm ve 60 karede kalana kadar yeniden kurdum.",
+dbCard:"V60 kahve temalı alışkanlık ve odak uygulaması. Widget’ları ve kilit ekranı sayacı var; internet ve hesap istemiyor.",
+cgCard:"10.000 bölümlük renk karıştırma bulmacası. Her bölümün çözülebildiği, oyuncu görmeden önce kontrol ediliyor.",
+skCard:"3–8 arkadaşın tek telefonla oynadığı parti oyunu: gizlice oy ver, savunmayı dinle, kararı açıkla. Reklam yok, veri toplanmıyor.",
+p0:"DisasterAI, bitirme projem",
+p0b:"Bir binanın deprem, heyelan ve sel riskini puanlıyor, nedenini de internetsiz çalışan, ince ayarını benim yaptığım Türkçe bir dil modeliyle anlatıyor. TÜBİTAK 2209-A destekli."
+};
+var GAME={
+en:{start:"Drag the red block next to the blue one.",mixed:"Red and blue make purple. Slide it up to the purple gate.",yellow:"One left. Yellow goes out through the yellow gate.",yfirst:"Yellow is out. Now put red next to blue.",win:"Cleared! These are my three apps. Pick one to open it on the App Store.",
+ r:"Red block",b:"Blue block",y:"Yellow block",p:"Purple block",keys:"move with the arrow keys"},
+tr:{start:"Kırmızı bloğu mavinin yanına sürükle.",mixed:"Kırmızıyla mavi mor oldu. Onu yukarıdaki mor kapıya kaydır.",yellow:"Bir tane kaldı. Sarı, sarı kapıdan çıkıyor.",yfirst:"Sarı çıktı. Şimdi kırmızıyı mavinin yanına getir.",win:"Bitti! Bunlar benim üç uygulamam. Birini seç, App Store’da açılsın.",
+ r:"Kırmızı blok",b:"Mavi blok",y:"Sarı blok",p:"Mor blok",keys:"ok tuşlarıyla taşı"}};
+var doc=document,root=doc.documentElement,all=function(s,r){return [].slice.call((r||doc).querySelectorAll(s))};
+var lang=root.lang==='tr'?'tr':'en',KINDS=[['data-i18n',null],['data-i18n-alt','alt'],['data-i18n-aria','aria-label']];
+var items=[];
+KINDS.forEach(function(k){all('['+k[0]+']').forEach(function(n){items.push({n:n,a:k[1],key:n.getAttribute(k[0]),en:k[1]?n.getAttribute(k[1]):n.textContent})})});
+var links=all('[data-tr-href]').map(function(n){return{n:n,en:n.getAttribute('href'),tr:n.getAttribute('data-tr-href')}});
+var meta=doc.querySelector('meta[name=description]'),enTitle=doc.title,enDesc=meta.content;
+function apply(l){lang=l;root.lang=l;
+ doc.title=l==='tr'?TR.title:enTitle;meta.content=l==='tr'?TR.desc:enDesc;
+ items.forEach(function(i){var v=l==='tr'&&TR[i.key]||i.en;if(i.a)i.n.setAttribute(i.a,v);else i.n.textContent=v});
+ links.forEach(function(i){i.n.href=i[l]});
+ all('.lang button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.lang===l))});
+ speak();}
+all('.lang button').forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.lang);try{localStorage.setItem('portfolio-lang',lang)}catch(e){}})});
+
+/* Ayrıntı pencereleri */
+all('[data-open]').forEach(function(b){b.addEventListener('click',function(){var d=doc.getElementById(b.dataset.open);d.showModal();d.scrollTop=0})});
+all('dialog').forEach(function(d){d.addEventListener('click',function(e){if(e.target===d)d.close()})});
+
+/* Mini bulmaca: Color Gates'in karıştırma ve kapı kuralı */
+var W=6,H=5,STONES=[[0,0],[5,0]],board=doc.getElementById('board'),say=doc.getElementById('say'),state='start',pieces=[],prize=doc.getElementById('prize');
+var DROP='<svg viewBox="0 0 20 24" aria-hidden="true"><path d="M10 1C10 1 2 10 2 15.5a8 8 0 0016 0C18 10 10 1 10 1z"/></svg>';
+STONES.forEach(function(s){var d=doc.createElement('span');d.className='stone';d.style.left=s[0]*100/W+'%';d.style.top=s[1]*100/H+'%';d.innerHTML='<i></i>';board.appendChild(d)});
+function speak(){prize.hidden=state!=='win';say.textContent=GAME[lang][state];pieces.forEach(function(p){p.el.setAttribute('aria-label',GAME[lang][p.k]+', '+GAME[lang].keys)})}
+function place(p){p.el.style.transform='translate('+p.x*100+'%,'+p.y*100+'%)'}
+function make(k,x,y,cells){
+ var p={k:k,x:x,y:y,cells:cells,el:doc.createElement('button')},col={r:'red',b:'blue',y:'yellow',p:'purple'}[k];
+ p.el.type='button';p.el.className='piece';p.el.style.setProperty('--k','var(--'+col+')');
+ p.el.innerHTML=cells.map(function(c){return '<span class="cell" style="left:'+c[0]*100+'%;top:'+c[1]*100+'%"><i></i>'+(k==='r'||k==='b'?DROP:'')+'</span>'}).join('');
+ place(p);board.appendChild(p.el);pieces.push(p);bind(p);return p}
+function at(x,y,skip){return pieces.some(function(q){return q!==skip&&!q.gone&&q.cells.some(function(c){return q.x+c[0]===x&&q.y+c[1]===y})})}
+function free(p,x,y){return p.cells.every(function(c){var a=x+c[0],b=y+c[1];return a>=0&&b>=0&&a<W&&b<H&&!STONES.some(function(s){return s[0]===a&&s[1]===b})&&!at(a,b,p)})}
+function step(p,dx,dy){if(p.gone||!free(p,p.x+dx,p.y+dy))return false;p.x+=dx;p.y+=dy;place(p);return true}
+function abs(p){return p.cells.map(function(c){return[p.x+c[0],p.y+c[1]]})}
+function leave(p,dx,dy){p.gone=true;p.el.classList.add('out');p.el.tabIndex=-1;p.el.style.transform='translate('+(p.x+dx)*100+'%,'+(p.y+dy)*100+'%)';
+ setTimeout(function(){p.el.remove()},460);
+ pieces=pieces.filter(function(q){return q!==p});
+ state=!pieces.length?'win':p.k==='p'?'yellow':pieces.length===1?'mixed':'yfirst';speak()}
+function settle(p,focus){
+ if(p.gone)return;var c=abs(p);
+ if(p.k==='p'&&c.some(function(a){return a[1]===0})&&c.every(function(a){return a[0]>=1&&a[0]<=4})){leave(p,0,-2.2);return}
+ if(p.k==='y'&&c.every(function(a){return a[0]===W-1&&a[1]>=3})){leave(p,1.6,0);return}
+ if(p.k==='r'||p.k==='b'){
+  var o=pieces.filter(function(q){return q!==p&&(q.k==='r'||q.k==='b')})[0];if(!o)return;var d=abs(o);
+  if(c.some(function(a){return d.some(function(b){return Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1])===1})})){
+   var u=c.concat(d),mx=Math.min.apply(0,u.map(function(a){return a[0]})),my=Math.min.apply(0,u.map(function(a){return a[1]}));
+   [p,o].forEach(function(q){q.gone=true;q.el.remove()});pieces=pieces.filter(function(q){return !q.gone});
+   var n=make('p',mx,my,u.map(function(a){return[a[0]-mx,a[1]-my]}));n.el.classList.add('pop');if(focus)n.el.focus();
+   state='mixed';speak();
+   if(my===0)setTimeout(function(){settle(n)},420);
+  }}}
+function bind(p){
+ var s=null;
+ p.el.addEventListener('pointerdown',function(e){if(p.gone||e.button)return;s={x:e.clientX,y:e.clientY,px:p.x,py:p.y,c:board.clientWidth/W};p.el.setPointerCapture(e.pointerId);all('.nudge',board).forEach(function(n){n.classList.remove('nudge')})});
+ p.el.addEventListener('pointermove',function(e){if(!s)return;
+  var tx=s.px+Math.round((e.clientX-s.x)/s.c),ty=s.py+Math.round((e.clientY-s.y)/s.c),moved=true;
+  while(moved&&(p.x!==tx||p.y!==ty)){var dx=Math.sign(tx-p.x),dy=Math.sign(ty-p.y);moved=false;
+   if(Math.abs(tx-p.x)>=Math.abs(ty-p.y)){moved=(dx&&step(p,dx,0))||(dy&&step(p,0,dy))}else{moved=(dy&&step(p,0,dy))||(dx&&step(p,dx,0))}}});
+ function up(){if(!s)return;s=null;settle(p)}
+ p.el.addEventListener('pointerup',up);p.el.addEventListener('pointercancel',up);
+ p.el.addEventListener('keydown',function(e){var d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(!d)return;e.preventDefault();if(step(p,d[0],d[1]))settle(p,true)})}
+function reset(){pieces.forEach(function(p){p.el.remove()});pieces=[];state='start';
+ make('r',0,3,[[0,0],[1,0]]).el.classList.add('nudge');make('y',2,1,[[0,0],[0,1]]);make('b',4,1,[[0,0],[1,0]]);speak()}
+doc.getElementById('again').addEventListener('click',reset);
+reset();apply(lang);
+})();
+</script>
 </body>
 </html>
